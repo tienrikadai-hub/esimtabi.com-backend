@@ -1,0 +1,62 @@
+wmproduct_id,apn_setting,telecom_info,note_attention,coverage_list,mapping_status
+WM-VN-VIETTEL-1GB-7D,internet,Viettel Vietnam,"Gói 1GB/7 ngày. Không cần bật Data Roaming. Tự động kết nối sau 2-3 phút khi đến Việt Nam.",Vietnam,active
+WM-VN-VIETTEL-3GB-15D,mobile.vndata,Viettel Vietnam,"Gói 3GB/15 ngày. Tốc độ 4G LTE. Hỗ trợ hotspot.",Vietnam,active
+WM-VN-VIETTEL-5GB-30D,internet,Viettel Vietnam,"Gói 5GB/30 ngày. Không giới hạn tốc độ. Hỗ trợ tethering.",Vietnam,active
+WM-VN-MOBIFONE-2GB-10D,internet,Mobifone Vietnam,"Gói 2GB/10 ngày. Bật Data Roaming. Khởi động lại thiết bị sau khi cài đặt.",Vietnam,active
+WM-VN-VINAPHONE-UNLIM,internet,Vinaphone Vietnam,"Gói không giới hạn data/30 ngày. Tốc độ giảm sau 10GB/ngày.",Vietnam,active
+WM-TH-AIS-1GB-5D,internet,AIS Thailand,"Gói 1GB/5 ngày. Bật Data Roaming. Phủ sóng toàn quốc Thái Lan.",Thailand,active
+WM-TH-AIS-3GB-8D,internet,AIS Thailand,"Gói 3GB/8 ngày. Tốc độ 4G+. Hỗ trợ 5G tại Bangkok và Phuket.",Thailand,active
+WM-TH-DTAC-5GB-15D,internet,DTAC Thailand,"Gói 5GB/15 ngày. Không giới hạn tốc độ. Hỗ trợ hotspot.",Thailand,active
+WM-TH-TRUE-UNLIM-30D,internet,True Move Thailand,"Gói unlimited/30 ngày. Tốc độ cao không giới hạn.",Thailand,active
+WM-SG-SINGTEL-2GB-7D,internet,Singtel Singapore,"Gói 2GB/7 ngày. Tốc độ 4G LTE. Phủ sóng toàn Singapore.",Singapore,active
+WM-SG-STARHUB-5GB-15D,internet,StarHub Singapore,"Gói 5GB/15 ngày. Hỗ trợ 5G. Không cần bật Data Roaming.",Singapore,active
+WM-MY-MAXIS-3GB-10D,internet,Maxis Malaysia,"Gói 3GB/10 ngày. Bật Data Roaming. Phủ sóng toàn Malaysia.",Malaysia,active
+WM-MY-CELCOM-UNLIM,internet,Celcom Malaysia,"Gói unlimited/30 ngày. Tốc độ giảm sau 15GB.",Malaysia,active
+WM-ID-TELKOMSEL-5GB,internet,Telkomsel Indonesia,"Gói 5GB/15 ngày. Phủ sóng tốt tại Bali và Jakarta.",Indonesia,active
+WM-ID-XL-10GB-30D,internet,XL Axiata Indonesia,"Gói 10GB/30 ngày. Tốc độ 4G LTE. Hỗ trợ hotspot.",Indonesia,active
+WM-PH-GLOBE-3GB-7D,internet,Globe Philippines,"Gói 3GB/7 ngày. Bật Data Roaming. Phủ sóng Manila và Cebu.",Philippines,active
+WM-PH-SMART-5GB-15D,internet,Smart Philippines,"Gói 5GB/15 ngày. Tốc độ 4G. Hỗ trợ tethering.",Philippines,active
+WM-JP-SOFTBANK-3GB-7D,internet,SoftBank Japan,"Gói 3GB/7 ngày. Chỉ data. Không hỗ trợ gọi/SMS. Phủ sóng toàn Nhật.",Japan,active
+WM-JP-DOCOMO-5GB-15D,internet,NTT Docomo Japan,"Gói 5GB/15 ngày. Tốc độ 4G LTE. Hỗ trợ 5G tại Tokyo.",Japan,active
+WM-JP-KDDI-UNLIM-30D,internet,KDDI au Japan,"Gói unlimited/30 ngày. Tốc độ cao. Hỗ trợ hotspot.",Japan,active
+WM-KR-SKT-3GB-7D,lte.sktelecom.com,SK Telecom Korea,"Gói 3GB/7 ngày. Tốc độ 4G LTE. Phủ sóng toàn Hàn Quốc.",South Korea,active
+WM-KR-KT-5GB-15D,internet,KT Korea,"Gói 5GB/15 ngày. Hỗ trợ 5G. Tốc độ cao không giới hạn.",South Korea,active
+WM-KR-LGU-UNLIM,internet,LG U+ Korea,"Gói unlimited/30 ngày. Tốc độ 5G. Hỗ trợ hotspot.",South Korea,active
+WM-CN-UNICOM-3GB-7D,3gnet,China Unicom,"Gói 3GB/7 ngày. Không bao gồm HK/Macau. VPN khuyến nghị.",China Mainland,active
+WM-CN-MOBILE-5GB-15D,cmnet,China Mobile,"Gói 5GB/15 ngày. Phủ sóng toàn Trung Quốc. Không bao gồm HK/Macau.",China Mainland,active
+WM-CN-TELECOM-10GB,ctnet,China Telecom,"Gói 10GB/30 ngày. Tốc độ 4G. VPN được khuyến nghị.",China Mainland,active
+WM-HK-CSL-3GB-7D,internet,CSL Hong Kong,"Gói 3GB/7 ngày. Tốc độ 4G+. Phủ sóng toàn Hong Kong.",Hong Kong,active
+WM-HK-3HK-5GB-15D,internet,3 Hong Kong,"Gói 5GB/15 ngày. Hỗ trợ 5G. Không cần bật Data Roaming.",Hong Kong,active
+WM-TW-CHUNGHWA-3GB,internet,Chunghwa Taiwan,"Gói 3GB/10 ngày. Tốc độ 4G LTE. Phủ sóng toàn Đài Loan.",Taiwan,active
+WM-TW-TAIWANMOBILE-5GB,internet,Taiwan Mobile,"Gói 5GB/15 ngày. Hỗ trợ 5G tại Taipei. Tốc độ cao.",Taiwan,active
+WM-AU-TELSTRA-5GB-15D,telstra.internet,Telstra Australia,"Gói 5GB/15 ngày. Tốc độ 4G/5G. Phủ sóng toàn Úc.",Australia,active
+WM-AU-OPTUS-10GB-30D,internet,Optus Australia,"Gói 10GB/30 ngày. Hỗ trợ 5G. Tốc độ cao không giới hạn.",Australia,active
+WM-AU-VODAFONE-UNLIM,internet,Vodafone Australia,"Gói unlimited/30 ngày. Tốc độ giảm sau 40GB.",Australia,active
+WM-NZ-SPARK-3GB-10D,internet,Spark New Zealand,"Gói 3GB/10 ngày. Tốc độ 4G. Phủ sóng toàn New Zealand.",New Zealand,active
+WM-NZ-VODAFONE-5GB,internet,Vodafone New Zealand,"Gói 5GB/15 ngày. Hỗ trợ hotspot. Tốc độ 4G LTE.",New Zealand,active
+WM-US-TMOBILE-5GB-15D,fast.t-mobile.com,T-Mobile USA,"Gói 5GB/15 ngày. Tốc độ 4G LTE. Phủ sóng toàn Mỹ.",United States,active
+WM-US-ATT-10GB-30D,broadband,AT&T USA,"Gói 10GB/30 ngày. Hỗ trợ 5G. Tốc độ cao.",United States,active
+WM-US-VERIZON-UNLIM,internet,Verizon USA,"Gói unlimited/30 ngày. Tốc độ 5G. Không giới hạn.",United States,active
+WM-CA-ROGERS-5GB-15D,internet,Rogers Canada,"Gói 5GB/15 ngày. Tốc độ 4G LTE. Phủ sóng toàn Canada.",Canada,active
+WM-CA-BELL-10GB-30D,internet,Bell Canada,"Gói 10GB/30 ngày. Hỗ trợ 5G. Tốc độ cao.",Canada,active
+WM-UK-EE-3GB-10D,internet,EE UK,"Gói 3GB/10 ngày. Tốc độ 4G+. Phủ sóng toàn UK.",United Kingdom,active
+WM-UK-VODAFONE-5GB,internet,Vodafone UK,"Gói 5GB/15 ngày. Hỗ trợ 5G. Tốc độ cao.",United Kingdom,active
+WM-UK-O2-UNLIM-30D,mobile.o2.co.uk,O2 UK,"Gói unlimited/30 ngày. Tốc độ giảm sau 25GB.",United Kingdom,active
+WM-FR-ORANGE-3GB-10D,internet,Orange France,"Gói 3GB/10 ngày. Tốc độ 4G. Phủ sóng toàn Pháp.",France,active
+WM-FR-SFR-5GB-15D,internet,SFR France,"Gói 5GB/15 ngày. Hỗ trợ hotspot. Tốc độ 4G LTE.",France,active
+WM-DE-TELEKOM-3GB,internet,Deutsche Telekom,"Gói 3GB/10 ngày. Tốc độ 4G LTE. Phủ sóng toàn Đức.",Germany,active
+WM-DE-VODAFONE-5GB,internet,Vodafone Germany,"Gói 5GB/15 ngày. Hỗ trợ 5G. Tốc độ cao.",Germany,active
+WM-IT-TIM-3GB-10D,internet,TIM Italy,"Gói 3GB/10 ngày. Tốc độ 4G. Phủ sóng toàn Ý.",Italy,active
+WM-IT-VODAFONE-5GB,internet,Vodafone Italy,"Gói 5GB/15 ngày. Hỗ trợ hotspot. Tốc độ 4G LTE.",Italy,active
+WM-ES-MOVISTAR-3GB,internet,Movistar Spain,"Gói 3GB/10 ngày. Tốc độ 4G. Phủ sóng toàn Tây Ban Nha.",Spain,active
+WM-ES-VODAFONE-5GB,internet,Vodafone Spain,"Gói 5GB/15 ngày. Hỗ trợ 5G. Tốc độ cao.",Spain,active
+WM-ASIA-MULTI-5GB,"internet","Multiple Carriers","Gói đa quốc gia Châu Á 5GB/15 ngày. Tự động chọn mạng tốt nhất.","Vietnam, Thailand, Singapore, Malaysia, Indonesia, Philippines",active
+WM-ASIA-MULTI-10GB,"internet","Multiple Carriers","Gói đa quốc gia Châu Á 10GB/30 ngày. Hỗ trợ 8 quốc gia.","Vietnam, Thailand, Singapore, Malaysia, Indonesia, Philippines, Cambodia, Laos",active
+WM-ASIA-PREMIUM-20GB,"internet","Premium Network","Gói đa quốc gia Châu Á Premium 20GB/30 ngày. Tốc độ cao.","Vietnam, Thailand, Singapore, Malaysia, Indonesia, Philippines, Japan, South Korea, Hong Kong, Taiwan",active
+WM-EU-MULTI-3GB,"internet","Multiple Carriers","Gói đa quốc gia Châu Âu 3GB/10 ngày. Phủ sóng 30+ quốc gia.","France, Germany, Italy, Spain, UK, Netherlands, Belgium, Switzerland, Austria, Portugal",active
+WM-EU-MULTI-5GB,"internet","Multiple Carriers","Gói đa quốc gia Châu Âu 5GB/15 ngày. Hỗ trợ 35+ quốc gia.","France, Germany, Italy, Spain, UK, Netherlands, Belgium, Switzerland, Austria, Portugal, Greece, Poland, Czech Republic, Hungary, Denmark, Sweden, Norway, Finland",active
+WM-EU-PREMIUM-10GB,"internet","Premium Network","Gói đa quốc gia Châu Âu Premium 10GB/30 ngày. Tốc độ 4G/5G.","All EU countries + UK + Switzerland + Norway",active
+WM-GLOBAL-BASIC-3GB,"internet","Global Network","Gói toàn cầu cơ bản 3GB/15 ngày. Phủ sóng 80+ quốc gia.","Asia, Europe, Americas, Oceania - 80+ countries",active
+WM-GLOBAL-STANDARD-5GB,"internet","Global Network","Gói toàn cầu tiêu chuẩn 5GB/30 ngày. Phủ sóng 120+ quốc gia.","Asia, Europe, Americas, Oceania, Middle East - 120+ countries",active
+WM-GLOBAL-PREMIUM-10GB,"internet","Global Network","Gói toàn cầu cao cấp 10GB/30 ngày. Phủ sóng 150+ quốc gia.","Worldwide - 150+ countries",active
+WM-GLOBAL-UNLIMITED,"internet","Global Network","Gói toàn cầu không giới hạn/30 ngày. Tốc độ giảm sau 20GB.","Worldwide - 150+ countries",active

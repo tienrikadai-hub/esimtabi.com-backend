@@ -1,0 +1,555 @@
+APN,Voice  SMS,Prepaid card (成品卡）,原生電信(Local Source),電信 Telecommunication Providers,Network Types,APN detail,Roaming Carrier,coverage area,注意事項 notification,Data reset  /Date reset(日期重置)
+"【Worldmove】台灣 
+Taiwan",,,, (Taiwan) Chunghwa Telecom,5G/4G,mobile.three.com.hk,3HK,Taiwan,,"Data reset 00:00 Taiwan  (UTC +8)/ 
+Date reset 00:00 Taiwan  (UTC +8)"
+"【Worldmove】中港澳
+China, Hong Kong, Macao",,,,"(China) China Unicom, （Hong Kong）CSL, （Macao）CTM",5G/4G,mobile,CSL,"China, Hong Kong, and Macao",,"Data reset 00:00 Taiwan  (UTC +8)/ 
+Date reset00:00 Taiwan  (UTC +8)"
+"【Worldmove】中港澳A
+China, Hong Kong, Macao A",,,,"（China）China Telecom, （Hong Kong）China Telecom HK / HKT, （Macao）China Telecom (Macau)",4G,CTExcel,China Telecom,"China, Hong Kong, and Macao",,"Data reset 00:00 Taiwan  (UTC +8)/ 
+Date reset00:00 Taiwan  (UTC +8)"
+"【Worldmove】中港澳台
+China, Hong Kong, Macao, Taiwan",,,,"（Mainland China）China Unicom、China Telecom, （Macao）CTM, （Hong Kong）CSL, （Taiwan）CHT",5G/4G,mobile,CSL,"China, Hong Kong, Macao, and Taiwan",,"Data reset  00:00 Taiwan  （UTC +8）/ 
+Date reset00:00 Taiwan  （UTC +8）"
+"【Worldmove】港澳
+Hong Kong, Macao",,,,"（Hong Kong）China Telecom HK/HKT, （Macao）China Telecom Macau (CT Macau)",4G,CTExcel,China Telecom,"Hong Kong, and Macao",,"Data reset 00:00 Taiwan  (UTC +8)/ 
+Date reset00:00 Taiwan  (UTC +8)"
+"【Worldmove】新馬印泰越
+Singapore, Malaysia, Indonesia, Thailand, Vietnam",,,,"(Singapore）Simba、Starhub, （Malaysia）Digi、Celcom、U Mobile, （Thailand）AIS、True Move, （Indonesia）Telkomsel、XL、Indosat, （Vietnam）Vietnamobile、Vinaphone
+",5G/4G,mobile.three.com.hk,3HK,"Singapore, Malaysia, Indonesia, Thailand, Vietnam",,"Data reset 00:00 Taiwan  (UTC +8)/ 
+Date reset00:00 Taiwan  (UTC +8)"
+"【Worldmove】新印泰 
+Singapore, Indonesia, Thailand",,,,（Singapore）Simba、Starhub （Thailand）AIS、True Move （Indonesia）Telkomsel、XL、Indosat,5G/4G,mobile.three.com.hk,3HK,"Singapore, Indonesia, Thailand",,"Data reset 00:00 Taiwan  (UTC +8)/ 
+Date reset00:00 Taiwan  (UTC +8)"
+"【Worldmove】新馬
+Singapore, Malaysia",,,,"(Singapore）Simba、Starhub, （Malaysia）Digi、Celcom、U Mobile",5G/4G,mobile.three.com.hk,3HK,"Singapore, Malaysia",,"Data reset 00:00 Taiwan  (UTC +8)/ 
+Date reset00:00 Taiwan  (UTC +8)"
+"【Worldmove】澳洲
+Australia",,,,Optus,5G/4G,mobile,CSL,Australia,,"Data reset 00:00 Taiwan  (UTC +8)/ 
+Date reset00:00 Taiwan  (UTC +8)"
+"【Worldmove】日本 
+Japan",,,V,(Japan) Docomo、Softbank、Rakuten Mobile、KDDI,5G/4G,mobile.three.com.hk,3HK,Japan,,"Data reset 00:00 Taiwan  (UTC +8)
+Date reset00:00 Taiwan  (UTC +8)"
+"【Worldmove】日本softbank
+ Japan softbank",,,V,Softbank,5G/4G,"APN：plus.4g 
+Username：plus
+Authentication Type：CHAP
+APN Type：default,ia,mms,supl,hipri",Softbank,Japan,,"Data reset 23:00 Japan  (UTC +9)/ 
+Date reset00:00 Taiwan  (UTC +8)"
+"【Worldmove】日本KDDI, 無限量/天
+Japan KDDI, unlimited per day",,V,V,日本（Japan）KDDI,5G/4G,"APN：au.5g.au-net.ne.jp
+Username：user@au.5g.au-net.ne.jp
+Password：au
+Identity verification type：CHAP",AU (KDDI),Japan,"Gói dữ liệu không giới hạn tại Nhật Bản:
+3 ngày: Dữ liệu không giới hạn, tốc độ tối đa không giảm tốc (Giới hạn Hotspot: 2GB)
+5 ngày: Dữ liệu không giới hạn, tốc độ tối đa không giảm tốc (Giới hạn Hotspot: 4GB)
+10 ngày: Dữ liệu không giới hạn, tốc độ tối đa không giảm tốc (Giới hạn Hotspot: 9GB)
+15 ngày: Dữ liệu không giới hạn, tốc độ tối đa không giảm tốc (Giới hạn Hotspot: 14GB)
+20 ngày: Dữ liệu không giới hạn, tốc độ tối đa không giảm tốc (Giới hạn Hotspot: 19GB)
+*Mã QR phải được quét và kích hoạt trong vòng 150 ngày kể từ khi đổi.",日本時間 00:00 Japan（UTC+9）
+【Worldmove】日本 Japan IIJ,,,V,IIJ Docomo,4G,vmobile.jp,IIJ (Docomo),Japan,,"Data reset 00:00 Japan  (UTC +9)/ 
+Date reset00:00 Taiwan  (UTC +8)"
+"【Worldmove】菲律賓
+Philippines",,,V,(Philippines) Globe、Smart ,5G/4G,	mobile.three.com.hk,3HK,Philippines,,"Data reset 00:00 Taiwan  (UTC +8)/ 
+Date reset00:00 Taiwan  (UTC +8)"
+"【Worldmove】阿聯酋
+UAE",,,,（UAE）DU,5G/4G,mobile.three.com.hk,3HK, UAE,,"
+Duration: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Reset: 00:00 (UTC+8)"
+"【Worldmove】韓國
+South Korea",,,, (South Korea) LG、SKT,5G/4G,mobile.three.com.hk,3HK,Korea,,"Data reset 00:00 Taiwan  (UTC +8)/ 
+Date reset00:00 Taiwan  (UTC +8)"
+"【Worldmove】紐澳
+New Zealand, Australia",,,,"（Australia）Telstra, （Australia）YES OPTUS",5G/4G,	mobile.three.com.hk,3HK,"Australia, New Zealand",,"Data reset: 00:00 Taiwan (UTC+8)
+Data reset: 00:00 Taiwan (UTC+8)"
+"【Worldmove】Plus紐澳
+Plus New Zealand, Australia",,,,"（Australia）YES OPTUS, （New Zealand）Vodafone",5G/4G,Plus,Plus Telecom,Australia/New Zealand,,"
+Date reset: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Data reset: 00:00 (UTC+0）"
+"【Worldmove】越南
+Vietnam",,,, Mobifone、Vietnamobile、Vinaphone,4G,	mobile.three.com.hk,3HK,Vietnam,,"Data reset  00:00 Taiwan (UTC +8)/ 
+Date reset00:00 Taiwan (UTC +8)"
+"【Worldmove】越南Mobifone, 5天, 30GB
+Vietnam Mobifone, 5 Days, 30GB","free incoming calls and SMS
+",V,V,Mobifone,4G/3G,m-wap,Mobifone,Vietnam,"Quay số 900 và nhấn 1 để kích hoạt khi đến nơi
+
+Kiểm tra số điện thoại: *0#
+
+Kiểm tra dung lượng data: Quay số *090*5# hoặc Gửi tin nhắn 'KT_ALL ' đến số 999
+
+*Gói 5 ngày với 30GB dữ liệu trong khu vực phủ sóng, nhận cuộc gọi và SMS miễn phí.
+
+*Mã QR phải được quét và kích hoạt trong vòng 30 ngày kể từ khi đổi.",Date reset Calendar day in Vietnam time  (UTC +7)
+"【Worldmove】越南Viettel 7/15/30天, 5GB/天
+Vietnam Viettel 7/15/30 Days, 5GB/Day",nhận tin nhắn SMS miễn phí.,V,V,viettel,5G/4G, v-internet,Viettel,Vietnam,"Khu vực phủ sóng cung cấp 5GB dữ liệu mỗi ngày và nhận tin nhắn SMS miễn phí.
+
+Gói 7 ngày / 15 ngày: Sau khi đổi mã QR, cần quét để kích hoạt trong vòng 30 ngày (kích hoạt có hiệu lực ngay lập tức sau khi quét).
+
+Gói 30 ngày: Sau khi đổi mã QR, cần quét để kích hoạt trong vòng 15 ngày (kích hoạt có hiệu lực ngay lập tức sau khi quét).
+
+Quay số kiểm tra số điện thoại: *101#
+
+Quay số kiểm tra dung lượng data: Gửi tin nhắn KTTK đến số 191",Date reset  Calendar day in Vietnam time  (UTC +7)
+【Worldmove】沙烏地阿拉伯 Saudi Arabia,,,,STC(Saudi Telecom Co),5G/4G,mobile.three.com.hk,3HK,Saudi Arabia,,"
+Date reset: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Data Reset: 00:00 (UTC+8)"
+"【Worldmove】Plus沙烏地阿拉伯
+Plus Saudi Arabia",,,,Etisalat,5G/4G,plus,Plus Telecom,Saudi Arabia,,"
+Date reset: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Data reset: 00:00 (UTC+0）"
+【Worldmove】俄羅斯 Russia,,,,VimpelCom（Beeline）,4G,plus,Plus Telecom,Russia,"
+
+*Dành cho sản phẩm dòng Nga: Khi kết nối mạng tại Nga, bạn cần chọn thủ công nhà mạng Beeline và chờ tin nhắn SMS từ nhà mạng. Nhấp vào liên kết trong tin nhắn, sau đó nhấp vào “Gỡ bỏ Hạn chế” trên trang (trong một số trường hợp có thể cần xác minh KYC). Sau khi quá trình hoàn tất thành công, hãy bật chuyển vùng dữ liệu để truy cập internet.","日期重置：24小時(不足1小時按1小時計)
+         流量重置：0時區0:00（UTC+0）
+Date reset: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Data reset: 00:00 (UTC+0）"
+【Worldmove】印度 India,,,,Bharti Airtel、vodafone、idea、Jio,4G,mobile,CSL,印度 India,,"Data reset 00:00 Taiwan  (UTC +8)/ 
+Date reset00:00 Taiwan  (UTC +8)"
+"【Worldmove】Unitel蒙古, 10天, 15GB
+Mongolia Unitel, 10 Days, 15GB","gọi nội hạt và SMS không giới hạn tại Mông Cổ.
+
+",V,V,Unitel,4G,internet,Unitel,Mongolia,"hu vực phủ sóng: 10 ngày, 15GB dữ liệu, gọi nội hạt và SMS không giới hạn tại Mông Cổ.
+
+*Mã QR phải được quét và kích hoạt trong vòng 30 ngày kể từ khi đổi.
+
+Kiểm tra dung lượng data: *1414#
+
+Kiểm tra số điện thoại: *1#","Date reset(日期重置)
+蒙古國時間自然日（UTC+8）"
+"【Worldmove】Morocco, 30 Days, 10GB
+摩洛哥, 30天, 10GB",,V,,Maroc Telecom、Orange,4G,data.sim or bicsapn,BICS, Morocco,,Date reset24hr  (24小時)
+"【Worldmove】美國
+USA",,,,AT&T,5G/4G,plus,Plus Telecom,USA,"
+Chỉ có hiệu lực sử dụng tại Hawaii; không bao gồm Saipan và Guam.","
+Date reset: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Data reset: 00:00 (UTC+0）"
+"【Worldmove】美國A
+USA A",,,,T-Mobile、Verizon,5G/4G,mobile.three.com.hk,3HK, USA,"
+Chỉ có hiệu lực sử dụng tại Hawaii; không bao gồm Saipan và Guam.","
+Duration: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Reset: 00:00 (UTC+8)"
+"【Worldmove】美加墨
+USA, Canada, Mexico ",,,,"（USA）T-Mobile、Verizon, （Canada）Rogers, （Mexico）AT&T、Telcel
+",5G/4G,mobile.three.com.hk,3HK,"USA, Canada, Mexico","
+Không hỗ trợ tại Yellowknife và Công viên Quốc gia Banff.","
+Duration: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Reset: 00:00 (UTC+8)"
+"【Worldmove】北美A
+North America A",,,,"（USA）AT&T、Verizon, （Brazil）Vivo、TIM, （Argentina）Movistar、Personal, （Chile）WOM、Movistar, （Ecuador）Movistar, （Peru）Movistar",5G/4G,plus,Plus Telecom,"USA, Canada, Mexico, Panama, Costa Rica, El Salvador",,"
+Date reset: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Data reset: 00:00 (UTC+0）"
+"【Worldmove】南美A
+South America A",,,,"（Brazil）Vivo、TIM, （Argentina）Movistar、Personal, （Chile）WOM、Movistar, （Ecuador）Movistar, （Peru）Movistar, （Uruguay）Movistar
+",5G/4G,plus,Plus Telecom,"
+Brazil, Argentina, Chile, Ecuador, Peru, Uruguay",,"
+Date reset: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Data reset: 00:00 (UTC+0）"
+"【Worldmove】塞班&關島
+Saipan&Guam",,,,（Saipan、Guam）Docomo Pacific,5G/4G,mobile.three.com.hk,3HK,"
+Saipan、Guam",,"Data reset 00:00 Taiwan（UTC +8）/ 
+Date reset00:00 Taiwan（UTC +8）"
+"【Worldmove】英國, 無限量/天
+UK, Unlimited data /day",,,,（UK）three UK,5G/4G,	mobile,CSL, UK,,"Data reset 00:00 Taiwan  (UTC +8)/ 
+Date reset00:00 Taiwan  (UTC +8)"
+"【Worldmove】非洲A
+Africa A",,,,"（Algeria）Orascom Algeria、Oreedo, （Tunisia）Ooredoo Tunisie、Tunisie Telecom, （Egypt）Etisalat、Orange Egypt (EMS), （South Africa）Telkom SA, （Ghana）Airtel(Tigo), （Reunion）TELCO",5G/4G,plus,Plus Telecom,"
+Algeria, Tunisia, Egypt, South Africa, Ghana, Reunion",,"日期重置：24小時(不足1小時按1小時計)
+         流量重置：0時區0:00（UTC+0）
+Date reset: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Data reset: 00:00 (UTC+0）"
+"【Worldmove】泰國(無限/天) 
+Thailand, Unlimited Data /day, 10mbps",,V,V,DTAC,5G/4G,www.dtac.co.th,DTAC,Thailand,"Tốc độ ổn định 10 Mbps không bị giảm.
+
+Mã QR phải được quét để kích hoạt trong vòng 180 ngày kể từ khi đổi (kích hoạt xảy ra ngay lập tức sau khi quét)..",Date reset00:00 Taiwan (UTC +8)
+"【Worldmove】土耳其
+Turkey",,,,AVEA（turk telekom）、Vodafone、Turkcell ,5G/4G,plus,Plus Telecom,Turkey,,"
+Date reset: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Data reset: 00:00 (UTC+0）"
+"【Worldmove】斯里蘭卡
+Sri Lanka",,,,Mobitel,4G/3G,plus,Plus Telecom,Sri Lanka,,"
+Date reset: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Data reset: 00:00 (UTC+0）"
+"【Worldmove】柬埔寨
+Cambodia",,,,Metfone 、Smart,4G,mobile.three.com.hk,3HK, Cambodia,,"Data reset 00:00 Taiwan（UTC +8）/ 
+Date reset00:00 Taiwan（UTC +8）"
+"【Worldmove】寮國
+Laos",,,,ETL,4G,mobile.three.com.hk,3HK,Laos,,"Data reset  00:00 Taiwan (UTC +8)/ 
+Date reset00:00 Taiwan (UTC +8)"
+"【Worldmove】TRUE 泰國 - Thailand Tourist 219
+TRUE Thailand - Thailand Tourist 219","Free incoming calls.
+",V,V,TrueMove,5G/4G,internet,TRUE,Thailand,"Dữ liệu tốc độ cao được nâng cấp từ 15GB lên 35GB. Ngày kết thúc: 28/02/2026
+Gói dữ liệu không giới hạn 7 ngày ở Thái Lan với 15GB dữ liệu tốc độ cao; tốc độ giảm xuống 1Mbps sau khi hết 15GB. Nhận cuộc gọi miễn phí.
+Cần quét và kích hoạt mã QR trong vòng 180 ngày kể từ khi đổi.
+Xin lưu ý rằng thời gian bắt đầu được tính từ lúc cài đặt.
+Xin lưu ý rằng không thể mua thêm các gói dịch vụ thoại và SMS. Để khôi phục dịch vụ thoại, người dùng phải đến cửa hàng True hoặc dtac để xác minh danh tính và kích hoạt lại.
+Cả SIM vật lý và eSIM Thái Lan đều không được lắp hoặc cài đặt ở các khu vực không thuộc vùng phủ sóng, nếu không gói cước sẽ bị vô hiệu và không sử dụng được.
+Các số quay số để kiểm tra:
+Kiểm tra dữ liệu: *900#
+Kiểm tra số điện thoại: *833#
+Kiểm tra số dư: *123#","
+Duration: 24 hours"
+"【Worldmove】TRUE 泰國 - Thailand Tourist 349
+TRUE Thailand - Thailand Tourist 349","Free incoming calls.
+",V,V,TrueMove,5G/4G,internet,TRUE,Thailand,"Gói dữ liệu không giới hạn 10 ngày ở Thái Lan với 50GB dữ liệu tốc độ cao; tốc độ giảm xuống 384kbps sau 50GB. Nhận cuộc gọi miễn phí.
+Cần quét và kích hoạt mã QR trong vòng 180 ngày kể từ khi đổi.
+Xin lưu ý rằng thời gian bắt đầu được tính từ lúc cài đặt.
+Xin lưu ý rằng không thể mua thêm các gói dịch vụ thoại và SMS. Để khôi phục dịch vụ thoại, người dùng phải đến cửa hàng True hoặc dtac để xác minh danh tính và kích hoạt lại.
+Cả SIM vật lý và eSIM Thái Lan đều không được lắp hoặc cài đặt ở các khu vực không thuộc vùng phủ sóng, nếu không gói cước sẽ bị vô hiệu và không sử dụng được.
+Các số quay số để kiểm tra:
+Kiểm tra dữ liệu: *900#
+Kiểm tra số điện thoại: *833#
+Kiểm tra số dư: *123#","天數：24小時
+Duration: 24 hours"
+"【Worldmove】TRUE 泰國 - Thailand Tourist 449
+TRUE Thailand - Thailand Tourist 449","Free incoming calls.
+",V,V,TrueMove,5G/4G,internet,TRUE,Thailand,"Cần quét và kích hoạt mã QR trong vòng 180 ngày kể từ khi đổi.
+Khu vực phủ sóng: 8 ngày dữ liệu không giới hạn, tốc độ tối đa trên mạng 5G không giảm tốc, gọi nội hạt Thái Lan không giới hạn, bao gồm 15 Baht Thái Lan tín dụng để gọi toàn cầu, nhận cuộc gọi miễn phí.
+Lưu ý: Thời gian sẽ được tính kể từ khi bắt đầu cài đặt.
+Cả SIM vật lý và eSIM Thái Lan đều không được lắp đặt hoặc cài đặt ở các khu vực không thuộc vùng phủ sóng, nếu không gói cước sẽ bị vô hiệu và không sử dụng được.
+Các số quay số để kiểm tra:
+Kiểm tra dữ liệu: *900#
+Kiểm tra số điện thoại: *833#
+Kiểm tra số dư: *123#","天數：24小時
+Duration: 24 hours"
+"【Worldmove】TRUE 泰國 - Thailand Tourist 699
+TRUE Thailand - Thailand Tourist 699","gọi nội hạt Thái Lan không giới hạn, 30 phút gọi đến Trung Quốc đại lục, Hồng Kông, Ma Cao, Đài Loan, Ấn Độ, Hàn Quốc và Việt Nam, bao gồm 15 Baht Thái Lan tín dụng để gọi toàn cầu, nhận cuộc gọi miễn phí.",V,V,TrueMove,5G/4G,internet,TRUE,Thailand,"Cần quét và kích hoạt mã QR trong vòng 180 ngày kể từ khi đổi.
+Gói dữ liệu không giới hạn 15 ngày ở Thái Lan, tốc độ tối đa trên mạng 5G không giảm tốc, gọi nội hạt Thái Lan không giới hạn, 30 phút gọi đến Trung Quốc đại lục, Hồng Kông, Ma Cao, Đài Loan, Ấn Độ, Hàn Quốc và Việt Nam, bao gồm 15 Baht Thái Lan tín dụng để gọi toàn cầu, nhận cuộc gọi miễn phí.
+Lưu ý: Thời gian sẽ được tính kể từ khi bắt đầu cài đặt.
+Cả SIM vật lý và eSIM Thái Lan đều không được lắp đặt hoặc cài đặt ở các khu vực không thuộc vùng phủ sóng, nếu không gói cước sẽ bị vô hiệu và không sử dụng được.
+Các số quay số để kiểm tra:
+Kiểm tra dữ liệu: *900#
+Kiểm tra số điện thoại: *833#
+Kiểm tra số dư: *123#","天數：24小時
+Duration: 24 hours"
+"【Worldmove】TRUE 泰國 - Thailand Tourist 1199
+TRUE Thailand - Thailand Tourist 1199","Gọi nội hạt Thái Lan không giới hạn.
+Bao gồm 100 Baht Thái Lan tín dụng để gọi toàn cầu.
+Nhận cuộc gọi miễn phí.",V,V,TrueMove,5G/4G,internet,TRUE,Thailand,"Dung lượng: 30 ngày dữ liệu không giới hạn, mạng 5G tốc độ tối đa không giảm tốc.
+Gọi & Nhắn tin:
+Gọi nội hạt Thái Lan không giới hạn.
+Bao gồm 100 Baht Thái Lan tín dụng để gọi toàn cầu.
+Nhận cuộc gọi miễn phí.
+Kích hoạt: Sau khi đổi mã QR, bạn phải quét và hoàn tất việc cài đặt trong vòng 180 ngày để kích hoạt (việc kích hoạt sẽ xảy ra ngay sau khi cài đặt hoàn tất).
+Lưu ý quan trọng: Cả SIM vật lý và eSIM Thái Lan đều không được lắp đặt hoặc cài đặt ở các khu vực không thuộc vùng phủ sóng, nếu không gói cước sẽ bị vô hiệu và không sử dụng được.
+Các số quay số để kiểm tra:
+Kiểm tra dung lượng data: *900#
+Kiểm tra số điện thoại: *833#
+Kiểm tra số dư: *123#","天數：24小時
+Duration: 24 hours"
+"【Worldmove】BICS 歐洲
+BICS Europe
+",,,,"(Austria): A1 Telekom/Three, (Belgium): Proximus, (Bulgaria): Mobiltel / Yettel, (Iceland): Siminn hf. / Syn hf, (Croatia): Tele2 / Vipnet, (Cyprus): Cyta-Vodafone / MTN, (Czech Republic): O2 / Vodafone, (Denmark): TDC / Telenor, (Estonia): EMT / Tele2, (Finland): Alands Telekom / DNA / Elisa / Telia Company, (France): Bouygues/Digicel/Free Mobile/Orange/SFR, (French Guiana): Outremer Telecom/Digicel Mobile Antilles/Dauphin Telecom, (Germany): Telefonica / Vodafone, (Greece): Nova / Vodafone, (Hungary): Yettel / Vodafone, (Ireland): Meteor (eir) / O2 / Three, (Italy): ILIAD / Vodafone / Wind / Wind Tre, (Latvia): Bite / LMT / Tele2, (Liechtenstein): FL1 / Orange, (Lithuania): Bite / Tele2 / Telia Lietuva, (Luxembourg): POST Luxembourg / Tango, (Malta): GO / Vodafone, (Netherlands): KPN(iBasis) / Vodafone, (Norway): NetCom / Telenor, (Poland): Orange / P4 PLAY / Plus, (Portugal): MEO / NOS Comunicacoes sa, (Romania): Orange / Vodafone, (Slovakia): O2 / Orange, (Slovenia): Mobitel / Telemach, (Spain): Orange / Telefonica Spain / Vodafone / Xfera, (Sweden): Tele2 / Telenor / Telia, (Switzerland): Salt Mobile SA / Sunrise, (Reunion): Orange Reunion/Societe Reunionnaise, (Gibraltar): Gibtelecom Ltd., (United Kingdom): O2 / Three / Vodafone",5G/4G,bicsapn or internet.proximus.be,BICS,"Austria, Belgium, Bulgaria, Iceland, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, French Guiana, Germany, Greece, Hungary, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden, Switzerland, Réunion, Gibraltar, United Kingdom",,"Data reset 00:00   (UTC +0)/ 
+Date reset00:00   (UTC +0)"
+"【Worldmove】歐洲, 30天, 20GB, 無限通話, 200簡訊, 全球通30分鐘 (默認PIN:0000)
+Europe, 30 days, 20GB, unlimited calls, 200 SMS, 30 minutes global calls (default PIN: 0000)","unlimited calls, 200 SMS, 30 minutes global calls",V,V,（Europe） Automatic,5G/4G,"APN：orange 
+User name：orange 
+Password：orange",Orange,"Andorra, Azores, Åland Islands, Germany, Austria, Balearic Islands, Belgium, Bulgaria, Canary Islands, Cyprus, Corfu, Crete, Cyclades, Croatia, Denmark, Spain, Estonia, Faroe Islands, Finland, France, Gibraltar, Greece, Guernsey, Hungary, Ireland, Iceland, Italy, Jersey, Latvia, Liechtenstein, Lithuania, Luxembourg, Madeira, Malta, Isle of Man, Norway, Netherlands, Poland, Portugal, Czech Republic, Rhodes, Romania, United Kingdom, San Marino, Sardinia, Sicily, Slovakia, Switzerland, Sweden, Vatican City, Slovenia.","Ghim mặc định (Default PIN): 0000
+
+Kiểm tra dung lượng (Check usage): #123#
+
+Kiểm tra số điện thoại (Check number): quay số 225
+
+Thông tin gói cước:
+Phủ sóng quốc gia: 30 ngày với 20GB dung lượng, gọi không giới hạn trong khu vực phủ sóng, 30 phút gọi toàn cầu, và 200 tin nhắn đến các quốc gia được phủ sóng.
+
+Nâng cấp gói cước: Bắt đầu từ ngày 10 tháng 4 năm 2025, giờ Pháp, các gói cước 14 ngày ban đầu được kích hoạt mới sẽ được nâng cấp thành gói 30 ngày, dung lượng không thay đổi.
+
+Kích hoạt: Sau khi đổi mã QR, bạn phải quét và hoàn tất việc cài đặt trong vòng 180 ngày để kích hoạt (việc kích hoạt sẽ xảy ra ngay sau khi cài đặt hoàn tất).",Date reset00:00 France  (UTC +1)
+"【Worldmove】歐洲, 30天, 50GB, 無限通話, 1000簡訊, 全球通120分鐘 (默認PIN:0000)
+Europe, 30 days, 50GB, unlimited calls, 1000 SMS, 120 minutes global calls (default PIN: 0000)","unlimited calls, 1000 SMS, 120 minutes global calls",V,V,（Europe） Automatic,5G/4G,"APN：orange
+ User name：orange 
+Password：orange",Orange,"Andorra, Azores, Åland Islands, Germany, Austria, Balearic Islands, Belgium, Bulgaria, Canary Islands, Cyprus, Corfu, Crete, Cyclades, Croatia, Denmark, Spain, Estonia, Faroe Islands, Finland, France, Gibraltar, Greece, Guernsey, Hungary, Ireland, Iceland, Italy, Jersey, Latvia, Liechtenstein, Lithuania, Luxembourg, Madeira, Malta, Isle of Man, Norway, Netherlands, Poland, Portugal, Czech Republic, Rhodes, Romania, United Kingdom, San Marino, Sardinia, Sicily, Slovakia, Switzerland, Sweden, Vatican City, Slovenia.","(Default PIN): 0000
+
+Kiểm tra dung lượng (Check usage): #123#
+
+Kiểm tra số điện thoại (Check number): quay số 225
+
+Thông tin gói cước:
+Thời hạn & Dung lượng: 30 ngày sử dụng trong quốc gia phủ sóng với 50GB dung lượng data tốc độ cao.
+Gọi & Nhắn tin:
+Gọi không giới hạn trong khu vực phủ sóng.
+120 phút gọi toàn cầu.
+1000 tin nhắn (SMS) đến các quốc gia được phủ sóng.
+Nâng cấp gói cước: Bắt đầu từ ngày 10 tháng 4 năm 2025, giờ Pháp, các gói cước 14 ngày ban đầu được kích hoạt mới sẽ được nâng cấp thành gói 30 ngày, dung lượng data không thay đổi.
+Kích hoạt: Sau khi đổi mã QR, bạn phải quét và hoàn tất việc cài đặt trong vòng 180 ngày để kích hoạt (việc kích hoạt sẽ xảy ra ngay sau khi cài đặt hoàn tất).",Date reset00:00 France  (UTC +1)
+"【Worldmove】歐洲, 30天, 100GB, 無限通話, 1000簡訊, 全球通120分鐘 (默認PIN:0000)
+Europe, 30 days, 100GB, unlimited calls, 1000 SMS, 120 minutes global calls (default PIN: 0000)"," unlimited calls, 1000 SMS, 120 minutes global calls",V,V,（Europe） Automatic,5G/4G,"APN：orange 
+User name：orange 
+Password：orange",Orange,"Andorra, Azores, Åland Islands, Germany, Austria, Balearic Islands, Belgium, Bulgaria, Canary Islands, Cyprus, Corfu, Crete, Cyclades, Croatia, Denmark, Spain, Estonia, Faroe Islands, Finland, France, Gibraltar, Greece, Guernsey, Hungary, Ireland, Iceland, Italy, Jersey, Latvia, Liechtenstein, Lithuania, Luxembourg, Madeira, Malta, Isle of Man, Norway, Netherlands, Poland, Portugal, Czech Republic, Rhodes, Romania, United Kingdom, San Marino, Sardinia, Sicily, Slovakia, Switzerland, Sweden, Vatican City, Slovenia.","(Default PIN): 0000
+
+Kiểm tra dung lượng (Check usage): #123#
+
+Kiểm tra số điện thoại (Check number): quay số 225
+
+Thông tin gói cước:
+Thời hạn & Dung lượng: 30 ngày sử dụng trong quốc gia phủ sóng với 100GB dung lượng data tốc độ cao.
+Gọi & Nhắn tin:
+Gọi không giới hạn trong khu vực phủ sóng.
+120 phút gọi toàn cầu.
+1000 tin nhắn (SMS) đến các quốc gia được phủ sóng.
+Nâng cấp gói cước: Bắt đầu từ ngày 10 tháng 4 năm 2025, giờ Pháp, các gói cước mới được kích hoạt sẽ được nâng cấp thành gói 30 ngày với 100GB dung lượng.
+Kích hoạt: Sau khi đổi mã QR, bạn phải quét và hoàn tất việc cài đặt trong vòng 180 ngày để kích hoạt (việc kích hoạt sẽ xảy ra ngay sau khi cài đặt hoàn tất).",Date reset00:00 France  (UTC +1)
+"【Worldmove】全球Orange World 30天
+Global Orange World 30 Days",,V,,Coverage area for 30 days 自動/Automatic,,"APN：orange 
+User name：orange 
+Password：orange",Orange,"
+
+
+Countries covered by the offer
+The global amount of data depends on the zone you are traveling to.
+Zone 1: 20 GB, 15 minutes of calls and 50 SMS accross 70+ destinations worldwide and in all Europe.
+
+Andorra, Azores, Aland islands, Austria, Balearic islands, Belgium, Bosnia and Herzegovina, Bulgaria, Canary islands, Corfu, Crete, Croatia, Cyprus, Cyclades islands, Czech Republic, Denmark, Estonia, Faroe islands, Finland, France mainland (+Desirada Island, Guadeloup, French Guyana, Marie-Galante Island, Martinica, Reunion island, Saint islands, Mayotte, St Barthelemy, St Martin, St Pierre and Miquelon island), Germany, Georgia, Gibraltar, Greece, Guernsey, Hungary, Ireland, Iceland, Italy, Jersey, Latvia, Liechtenstein, Lithuania, Luxembourg, Madeira, Malta, Isle of Man, Netherlands, Norway, Poland, Portugal, Rhodes, Romania, Spain, United Kingdom, San Marino, Sardinia, Serbia, Sicily, Slovakia, Slovenia, Switzerland, Sweden, Ukraine, Vatican
+
+Other Countries:
+
+USA, Canada, South Africa, Albania, Algeria, Saudi Arabia, Argentina, Armenia, Australia, Tasmania, Bangladesh, Benin, Belarus, Botswana, Brazil, Burkina Faso, Cambodia, Cameroon, Central African Republic, Chile, China, Hong Kong, Macao, Colombia, Democratic Republic of the Congo (Congo-Kinshasa), South Korea, Costa Rica, Ivory Coast, United Arab Emirates, Ecuador, Gabon, Guatemala, Guinea-Bissau, Guinea (Conakry), Honduras, India, Indonesia, Israel, Japan, Jordan, Kosovo, Laos, North Macedonia, Madagascar, Malaysia, Mali, Morocco, Mexico, Moldova, Montenegro, Nicaragua, Chatham Islands, New Zealand, Uzbekistan, Pakistan, Peru, Philippines, Puerto Rico, Russia, El Salvador, Senegal, Singapore, Taiwan, Thailand, Tunisia, Turkey, Northern Cyprus (Turkish), Uruguay, Vietnam.
+
+Zone 2 (12 destinations): 15GB, 15 minutes of calls, 50 SMS
+Bahrain, Egypt, New Caledonia, Kenya, Kuwait, Mauritius, Nepal, Oman, Paraguay, Qatar, Dominican Republic, Sri Lanka.
+
+Zone 3 (16 destinations): 10GB, 15 minutes of calls, 50 SMS
+Bolivia, Republic of the Congo (Congo-Brazzaville), Ethiopia, Ghana, Jamaica, Liberia, Mozambique, Niger, Nigeria, Uganda, Rwanda, Seychelles, Sierra Leone, Tanzania, Chad, Zambia.
+
+Zone 4 (14 destinations): 5GB, 10 minutes of calls, 50 SMS
+Azerbaijan, Brunei, Fiji, French Polynesia, Iraq, Lesotho, Mauritania, Mongolia, Palestine, Panama, Papua New Guinea, Tonga, Vanuatu.
+
+Zone 5 (30 destinations): 1GB, 10 minutes of calls, 50 SMS
+Afghanistan, Antigua and Barbuda, Aruba, Bahamas, Barbados, Cape Verde, Cuba, Curaçao, Bonaire, Saba, Sint Eustatius, Sint Maarten (Dutch part), Greenland, Grenada, Equatorial Guinea, Guyana, Kazakhstan, Lebanon, Anguilla, Montserrat, Turks and Caicos, Turks and Caicos Islands, British Virgin Islands, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Suriname, Togo, Trinidad and Tobago, Venezuela, Yemen.
+
+Zone 6 : 50 MB Rest of the World, 10 minutes of calls, 50 SMS.
+","*Đối với các sản phẩm dòng Nga, khi kết nối mạng tại Nga, bạn cần chọn thủ công nhà mạng Beeline và chờ nhận tin nhắn SMS từ nhà mạng. Nhấp vào liên kết trong tin nhắn, sau đó chọn 【Giải trừ hạn chế】 (trong một số trường hợp có thể cần xác minh KYC). Sau khi hoàn tất thao tác, bạn có thể bật chuyển vùng dữ liệu và truy cập internet bình thường.
+
+*Dành cho sản phẩm dòng Nga: Khi kết nối mạng tại Nga, bạn cần chọn thủ công nhà mạng Beeline và chờ tin nhắn SMS từ nhà mạng. Nhấp vào liên kết trong tin nhắn, sau đó nhấp vào “Gỡ bỏ Hạn chế” trên trang (trong một số trường hợp có thể cần xác minh KYC). Sau khi quá trình hoàn tất thành công, hãy bật chuyển vùng dữ liệu để truy cập internet.
+
+*Mã PIN mặc định (Default PIN): 0000
+
+*Kiểm tra số điện thoại (Check phone number): 225
+
+*Kiểm tra dung lượng (Check usage): #123#
+
+Phạm vi phủ sóng 30 ngày:
+Khu vực 1: 20GB dữ liệu + 15 phút gọi + 50 tin nhắn (bao gồm hơn 70 khu vực)
+Khu vực 2: 15GB dữ liệu + 15 phút gọi + 50 tin nhắn (bao gồm 12 khu vực)
+Khu vực 3: 10GB dữ liệu + 15 phút gọi + 50 tin nhắn (bao gồm 16 khu vực)
+Khu vực 4: 5GB dữ liệu + 10 phút gọi + 50 tin nhắn (bao gồm 14 khu vực)
+Khu vực 5: 1GB dữ liệu + 10 phút gọi + 50 tin nhắn (bao gồm 30 khu vực)
+Khu vực 6: 50MB dữ liệu + 10 phút gọi + 50 tin nhắn (bao gồm tất cả các khu vực toàn cầu khác)
+30 ngày phủ sóng tại các khu vực:
+Zone 1: 20GB data + 15 minutes of voice calls + 50 SMS (covers over 70 regions)
+Zone 2: 15GB data + 15 minutes of voice calls + 50 SMS (covers 12 regions)
+Zone 3: 10GB data + 15 minutes of voice calls + 50 SMS (covers 16 regions)
+Zone 4: 5GB data + 10 minutes of voice calls + 50 SMS (covers 14 regions)
+Zone 5: 1GB data + 10 minutes of voice calls + 50 SMS (covers 30 regions)
+Zone 6: 50MB data + 10 minutes of voice calls + 50 SMS (covers all other global regions)
+*Tham khảo khu vực phủ sóng bằng tiếng Anh: https://travel.orange.com/en/data-only/orhldwrld/
+
+*Cần quét và kích hoạt mã QR trong vòng 30 ngày kể từ khi đổi.
+
+*The QR code must be scanned and activated within 30 days after redemption.",Date resetReset every 24 HR(每24小時)
+"【Worldmove】澳洲-Vodafone, 15天, 10GB
+本地無限通話
+Australia-Vodafone, 15 Days, 10GB
+local unlimited calls
+
+",local unlimited calls,V,V,Vodafone,4G,live.vodafone.com,Vodafone,Australia,"*Kiểm tra dung lượng: BAL to 126101
+
+*Lưu ý: Thẻ sẽ được kích hoạt ngay lập tức sau khi đổi mã QR.
+
+*Sau khi quét mã QR để cài đặt, bạn cần nhập mã xác nhận (mã xác nhận sẽ hiển thị trên trang web khi bạn đổi mã).
+
+*Khu vực phủ sóng: 10GB trong 15 ngày, gọi nội hạt không giới hạn.
+
+*eSIM có thể quét tối đa ba lần. Việc quét lặp lại sẽ làm cho eSIM bị vô hiệu.",Date reset 00:00Australia  (UTC +9.5)
+"【Worldmove】澳洲-Vodafone, 15天, 35GB
+本地無限通話，250分鐘國際通話
+Australia-Vodafone, 15 Days, 35GB
+Local unlimited calls, plus 250 minutes of international calls.","Local unlimited calls, plus 250 minutes of international calls.",V,V,Vodafone,4G,live.vodafone.com,Vodafone,Australia,"*Kiểm tra dung lượng: BAL to 126101
+
+*Lưu ý: Thẻ sẽ được kích hoạt ngay lập tức sau khi đổi mã QR.
+
+*Sau khi quét mã QR để cài đặt, bạn cần nhập mã xác nhận (mã xác nhận sẽ hiển thị trên trang web khi bạn đổi mã).
+
+*Khu vực phủ sóng: 35GB trong 15 ngày, gọi nội hạt không giới hạn.
+
+*250 phút gọi quốc tế đến các quốc gia sau: Canada, Hoa Kỳ, Singapore, Malaysia, Trung Quốc, Vương quốc Anh, Ireland, Hàn Quốc, Ấn Độ, New Zealand, Ý, Nhật Bản, Thái Lan, Hồng Kông, Indonesia, Đài Loan, Pháp, Hy Lạp, Việt Nam, Tây Ban Nha, Bồ Đào Nha, Pakistan, Philippines, Bangladesh, Sri Lanka.
+
+*eSIM có thể quét tối đa ba lần. Việc quét lặp lại sẽ làm cho eSIM bị vô hiệu.",Date reset 00:00Australia  (UTC +9.5)
+"【Worldmove】亞洲多地A
+Asia Multi-region A",,,,"Mainland China: ChinaUnicom, ChinaTelecom, Hong Kong: CSL, Macau: CTM, Singapore: Singtel, Malaysia: Maxis, Thailand: AIS, DTAC, Indonesia: Telkomsel, Vietnam: Mobifone, Vietnamobile, Philippines: Globe, Japan: KDDI, softbank, Korea: SKT, KT",5G/4G,mobile,CSL,"China, Hong Kong, Macau, Singapore, Malaysia, Thailand, Indonesia, Vietnam, Philippines, Japan, South Korea",,"Data reset 00:00 Taiwan（UTC +8）/ 
+Date reset00:00 Taiwan（UTC +8）"
+"【Worldmove】孟加拉
+Bangladesh",,,,Banglalink Digital,4G/3G,plus,Plus Telecom,Bangladesh,,"
+Date reset: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Data reset: 00:00 (UTC+0）"
+"【Worldmove】多地區 A 
+Multi-region A",,,,"Australia: Telstra, Optus, Albania: Vodafone, Ireland: Vodafone, Meteor, Estonia: Elisa, Telia, Tele2, Austria: A1, Pakistan: Jazz, Bulgaria: Vivacom, Mobiltel, Telenor, Belgium: Proximus, Orange, Telenet, Iceland: Vodafone, Poland: Plus, Denmark: TDC, Telenor, Telia, Germany: Vodafone, O2, France: Bouygues, Orange, Finland: Elisa, Telia, DNA, Kazakhstan: Beeline, Tele2, Netherlands: KPN, Vodafone, Montenegro: MTEL, Kyrgyzstan: Beeline, Czech Republic: O2, Vodafone, Croatia: Tele2, VIP, Latvia: Bite, LMT, Lithuania: Telia, Bite, Tele2, Liechtenstein: FL1, Luxembourg: Tango, Orange, Romania: DIGI, Vodafone, Orange",5G/4G,mobile,CSL,"Australia, Macau, Pakistan, Dominica, Russia, Philippines, South Korea, Cambodia, Kuwait, Malaysia, United States, Nigeria, Japan, Sri Lanka, Taiwan, Thailand, Turkey, Hong Kong, Singapore, New Zealand, Israel, India, Indonesia, Vietnam, China","
+
+*Dành cho sản phẩm dòng Nga: Khi kết nối mạng tại Nga, bạn cần chọn thủ công nhà mạng Beeline và chờ tin nhắn SMS từ nhà mạng. Nhấp vào liên kết trong tin nhắn, sau đó nhấp vào “Gỡ bỏ Hạn chế” trên trang (trong một số trường hợp có thể cần xác minh KYC). Sau khi quá trình hoàn tất thành công, hãy bật chuyển vùng dữ liệu để truy cập internet.","Data reset 00:00 Taiwan  (UTC +8)/
+Date reset00:00 Taiwan  (UTC +8)"
+"【Worldmove】多地區 F 
+Multi-region F",,,,"Albania: Vodafone, Ireland: Vodafone, Meteor, Estonia: Elisa, Telia, Tele2, Austria: A1, Pakistan: Jazz, Bulgaria: Vivacom, Mobiltel, Telenor, Belgium: Proximus, Orange, Telenet, Iceland: Vodafone, Poland: Plus, Denmark: TDC, Telenor, Telia, Germany: Vodafone, O2, France: Bouygues, Orange, Finland: Elisa, Telia, DNA, Kazakhstan: Beeline, Tele2, Netherlands: KPN, Vodafone, Montenegro: MTEL, Kyrgyzstan: Beeline, Czech Republic: O2, Vodafone, Croatia: Tele2, VIP, Latvia: Bite, LMT, Lithuania: Telia, Bite, Tele2, Liechtenstein: FL1, Luxembourg: Tango, Orange, Romania: DIGI, Vodafone, Orange, Malta: Melita, GO, Vodafone, United States: AT&T, Moldova: Orange, Moldcell, Norway: Telenor, Ice, Telia, Portugal: Optimus, MEO, Vodafone, Sweden: Telenor, Telia, Tele2, Switzerland: Sunrise, Salt, Serbia: Yettel, Cyprus: Epic, Slovakia: Orange, O2, Slovenia: Telemach, A1, Turkey: Turk Telekom, Vodafone, Turkcell, Ukraine: MTS, Kyivstar, Uzbekistan: Beeline, Spain: Movistar, Orange, Vodafone, Greece: Nova, Vodafone, New Zealand: Vodafone (One NZ), Hungary: Vodafone, Telenor, Israel: Pelephone, Hot Mobile, Italy: Vodafone, iliad, United Kingdom: Vodafone, EE, O2",5G/4G,plus,Plus Telecom,"Albania, Ireland, Estonia, Austria, Pakistan, Bulgaria, Belgium, Iceland, Poland, Denmark, Germany, France, Finland, Kazakhstan, Netherlands, Montenegro, Kyrgyzstan, Czech Republic, Croatia, Latvia, Lithuania, Liechtenstein, Luxembourg, Romania, Malta, United States, Moldova, Norway, Portugal, Sweden, Switzerland, Serbia, Cyprus, Slovakia, Slovenia, Turkey, Ukraine, Uzbekistan, Spain, Greece, New Zealand, Hungary, Israel, Italy, United Kingdom.",,"日期重置：24小時(不足1小時按1小時計)
+         流量重置：0時區0:00（UTC+0）
+Date reset: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Data reset: 00:00 (UTC+0）"
+"【Worldmove】多地區 G
+Multi-region G",,,,"Albania: Vodafone, Ireland: Vodafone, Meteor, Estonia: Elisa, Telia, Tele2, Áo: A1, Pakistan: Jazz, Bulgaria: Vivacom, Mobiltel, Telenor, Bỉ: Proximus, Orange, Telenet, Iceland: Vodafone, Ba Lan: Plus, Đan Mạch: TDC, Telenor, Telia, Đức: Vodafone, O2, Pháp: Bouygues, Orange, Phần Lan: Elisa, Telia, DNA, Kazakhstan: Beeline, Tele2, Hà Lan: KPN, Vodafone, Montenegro: MTEL, Kyrgyzstan: Beeline, Cộng hòa Séc: O2, Vodafone, Croatia: Tele2, VIP, Latvia: Bite, LMT, Litva: Telia, Bite, Tele2, Liechtenstein: FL1, Luxembourg: Tango, Orange, Romania: Digi, Vodafone, Orange, Malta: Melita, GO, Vodafone, Hoa Kỳ: AT&T, Moldova: Orange, Moldcell, Na Uy: Telenor, Ice, Telia, Bồ Đào Nha: Optimus, MEO, Vodafone, Thụy Điển: Telenor, Telia, Tele2, Thụy Sĩ: Sunrise, Salt, Serbia: Yettel, Síp: Epic, Slovakia: Orange, O2, Slovenia: Telemach, A1, Thổ Nhĩ Kỳ: Turk Telekom, Vodafone, Turkcell, Ukraine: MTS, Kyivstar, Uzbekistan: Beeline, Tây Ban Nha: Movistar, Orange, Vodafone, Hy Lạp: Nova, Vodafone, New Zealand: Vodafone (One NZ), Hungary: Vodafone, Telenor, Israel: Pelephone, Hot Mobile, Ý: Vodafone, iliad, Vương quốc Anh: Vodafone, EE, O2, Tunisia: Ooredoo Tunisie, Tunisie Telecom, Kuwait: Zain, Kuwait Telecom, Armenia: Vivacell, Belarus: Unitary Velcom",5G/4G,plus,Plus Telecom,"Albania, Ireland, Estonia, Austria, Pakistan, Bulgaria, Belgium, Iceland, Poland, Denmark, Germany, France, Finland, Kazakhstan, Netherlands, Montenegro, Kyrgyzstan, Czech Republic, Croatia, Latvia, Lithuania, Liechtenstein, Luxembourg, Romania, Malta, United States, Moldova, Norway, Portugal, Sweden, Switzerland, Serbia, Cyprus, Slovakia, Slovenia, Turkey, Ukraine, Uzbekistan, Spain, Greece, New Zealand, Hungary, Israel, Italy, United Kingdom, Tunisia, Kuwait, Armenia, Belarus.",,"日期重置：24小時(不足1小時按1小時計)
+         流量重置：0時區0:00（UTC+0）
+Date reset: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Data reset: 00:00 (UTC+0）"
+"【Worldmove】多地區 H 
+Multi-region H",,,,"Ireland: Vodafone, Meteor, Estonia: Elisa, Telia, Tele2, Austria: A1, Pakistan: Jazz, Bulgaria: Vivacom, Mobiltel, Telenor, Belgium: Proximus, Orange, Telenet, Iceland: Vodafone, Poland: Plus, Denmark: TDC, Telenor, Telia, Germany: Vodafone, O2, France: Bouygues, Orange, Finland: Elisa, Telia, DNA, Kazakhstan: Beeline, Tele2, Netherlands: KPN, Vodafone, Montenegro: MTEL, Kyrgyzstan: Beeline, Czech Republic: O2, Vodafone, Croatia: Tele2, VIP, Latvia: Bite, LMT, Lithuania: Telia, Bite, Tele2, Liechtenstein: FL1, Luxembourg: Tango, Orange, Romania: Digi, Vodafone, Orange, Malta: Melita, GO, Vodafone, United States: AT&T, Moldova: Orange, Moldcell, Norway: Telenor, Ice, Telia, Portugal: Optimus, MEO, Vodafone, Sweden: Telenor, Telia, Tele2, Switzerland: Sunrise, Salt, Serbia: Yettel, Cyprus: Epic, Slovakia: Orange, O2, Slovenia: Telemach, A1, Turkey: Turk Telekom, Vodafone, Turkcell, Ukraine: MTS, Kyivstar, Uzbekistan: Beeline, Spain: Movistar, Orange, Vodafone, Greece: Nova, Vodafone, New Zealand: Vodafone (One NZ), Hungary: Vodafone, Telenor, Israel: Pelephone, Hot Mobile, Italy: Vodafone, iliad, United Kingdom: Vodafone, EE, O2, Tunisia: Ooredoo Tunisie / Tunisie Telecom, Kuwait: Zain, Kuwait Telecom, Armenia: Vivacell, Belarus: Unitary velcom, Sri Lanka: Mobitel, India: Idea (Vi), Vodafone, Georgia: Geocell, Mobitel (Beeline), Faroe Islands: Faroese Telecom, Vodafone, Algeria: Orascom (djezzy), Oreedo, Australia: Optus, Vodafone, North Macedonia: VIP Mobile (A1), French Reunion: TELCO, Azerbaijan: Azercell, Bakcell, Qatar: Vodafone, Ooredoo, Andorra: Andorra Telecom, Bahrain: STC (Viva), Zain, Russia: Tele2, Beeline, Bosnia and Herzegovina: BH Telecom, Ghana: Airtel (Tigo), Tajikistan: TT Mobile (Megafon), Morocco: Wana (INWI), Fiji: Vodafone, Bangladesh: Banglalink, Gibraltar: Gibtelecom, Canada: Telus, Bell, SaskTel, Roger, WIND Mobile, Egypt: Etisalat / Orange Egypt (EMS), French Guiana: Bouygues, DigiCel, UAE: Etisalat, DU, Iraq: Korek Telecom, Saudi Arabia: Etisalat (Mobily), Isle of Man, Guernsey, Jersey: Manx, Sure, Laos: ETL Mobile",5G/4G,plus,Plus Telecom,"Albania, Ireland, Estonia, Austria, Pakistan, Bulgaria, Belgium, Iceland, Poland, Denmark, Germany, France, Finland, Kazakhstan, Netherlands, Montenegro, Kyrgyzstan, Czech Republic, Croatia, Latvia, Lithuania, Liechtenstein, Luxembourg, Romania, Malta, United States, Moldova, Norway, Portugal, Sweden, Switzerland, Serbia, Cyprus, Slovakia, Slovenia, Turkey, Ukraine, Uzbekistan, Spain, Greece, New Zealand, Hungary, Israel, Italy, United Kingdom, Tunisia, Kuwait, Armenia, Belarus, Sri Lanka, India, Georgia, Faroe Islands, Algeria, Australia, North Macedonia, French Réunion, Azerbaijan, Qatar, Andorra, Bahrain, Russia, Bosnia and Herzegovina, Ghana, Tajikistan, Morocco, Fiji.","*Dành cho sản phẩm dòng Nga: Khi kết nối mạng tại Nga, bạn cần chọn thủ công nhà mạng Beeline và chờ tin nhắn SMS từ nhà mạng. Nhấp vào liên kết trong tin nhắn, sau đó nhấp vào “Gỡ bỏ Hạn chế” trên trang (trong một số trường hợp có thể cần xác minh KYC). Sau khi quá trình hoàn tất thành công, hãy bật chuyển vùng dữ liệu để truy cập internet.","日期重置：24小時(不足1小時按1小時計)
+         流量重置：0時區0:00（UTC+0）
+Date reset: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Data reset: 00:00 (UTC+0）"
+"【Worldmove】多地區 I 
+Multi-region I",,,,"Ireland: Vodafone, Meteor, Estonia: Elisa, Telia, Tele2, Austria: A1, Pakistan: Jazz, Bulgaria: Vivacom, Mobiltel, Telenor, Belgium: Proximus, Orange, Telenet, Iceland: Vodafone, Poland: Plus, Denmark: TDC, Telenor, Telia, Germany: Vodafone, O2, France: Bouygues, Orange, Finland: Elisa, Telia, DNA, Kazakhstan: Beeline, Tele2, Netherlands: KPN, Vodafone, Montenegro: MTEL, Kyrgyzstan: Beeline, Czech Republic: O2, Vodafone, Croatia: Tele2, VIP, Latvia: Bite, LMT, Lithuania: Telia, Bite, Tele2, Liechtenstein: FL1, Luxembourg: Tango, Orange, Romania: Digi, Vodafone, Orange, Malta: Melita, GO, Vodafone, United States: AT&T, Moldova: Orange, Moldcell, Norway: Telenor, Ice, Telia, Portugal: Optimus, MEO, Vodafone, Sweden: Telenor, Telia, Tele2, Switzerland: Sunrise, Salt, Serbia: Yettel, Cyprus: Epic, Slovakia: Orange, O2, Slovenia: Telemach, A1, Turkey: Turk Telekom, Vodafone, Turkcell, Ukraine: MTS, Kyivstar, Uzbekistan: Beeline, Spain: Movistar, Orange, Vodafone, Greece: Nova, Vodafone, New Zealand: Vodafone (One NZ), Hungary: Vodafone, Telenor, Israel: Pelephone, Hot Mobile, Italy: Vodafone, iliad, United Kingdom: Vodafone, EE, O2, Tunisia: Ooredoo Tunisie / Tunisie Telecom, Kuwait: Zain, Kuwait Telecom, Armenia: Vivacell, Belarus: Unitary velcom, Sri Lanka: Mobitel, India: Idea (Vi), Vodafone, Georgia: Geocell, Mobitel (Beeline), Faroe Islands: Faroese Telecom, Vodafone, Algeria: Orascom (djezzy), Oreedo, Australia: Optus, Vodafone, North Macedonia: VIP Mobile (A1), French Reunion: TELCO, Azerbaijan: Azercell, Bakcell, Qatar: Vodafone, Ooredoo, Andorra: Andorra Telecom, Bahrain: STC (Viva), Zain, Russia: Tele2, Beeline, Bosnia and Herzegovina: BH Telecom, Ghana: Airtel (Tigo), Tajikistan: TT Mobile (Megafon), Morocco: Wana (INWI), Fiji: Vodafone, Bangladesh: Banglalink, Gibraltar: Gibtelecom, Canada: Telus, Bell, SaskTel, Roger, WIND Mobile, Egypt: Etisalat / Orange Egypt (EMS), French Guiana: Bouygues, DigiCel, UAE: Etisalat, DU, Iraq: Korek Telecom, Saudi Arabia: Etisalat (Mobily), Isle of Man, Guernsey, Jersey: Manx, Sure, Laos: ETL Mobile",5G/4G,plus,Plus Telecom,"Albania, Ireland, Estonia, Austria, Pakistan, Bulgaria, Belgium, Iceland, Poland, Denmark, Germany, France, Finland, Kazakhstan, Netherlands, Montenegro, Kyrgyzstan, Czech Republic, Croatia, Latvia, Lithuania, Liechtenstein, Luxembourg, Romania, Malta, United States, Moldova, Norway, Portugal, Sweden, Switzerland, Serbia, Cyprus, Slovakia, Slovenia, Turkey, Ukraine, Uzbekistan, Spain, Greece, New Zealand, Hungary, Israel, Italy, United Kingdom, Tunisia, Kuwait, Armenia, Belarus, Sri Lanka, India, Georgia, Faroe Islands, Algeria, Australia, North Macedonia, French Réunion, Azerbaijan, Qatar, Andorra, Bahrain, Russia, Bosnia and Herzegovina, Ghana, Tajikistan, Morocco, Fiji, Bangladesh, Gibraltar, Canada, Egypt, French Guiana, UAE, Iraq, Saudi Arabia, Isle of Man, Guernsey, Jersey, Laos.
+","*Dành cho sản phẩm dòng Nga: Khi kết nối mạng tại Nga, bạn cần chọn thủ công nhà mạng Beeline và chờ tin nhắn SMS từ nhà mạng. Nhấp vào liên kết trong tin nhắn, sau đó nhấp vào “Gỡ bỏ Hạn chế” trên trang (trong một số trường hợp có thể cần xác minh KYC). Sau khi quá trình hoàn tất thành công, hãy bật chuyển vùng dữ liệu để truy cập internet.","日期重置：24小時(不足1小時按1小時計)
+         流量重置：0時區0:00（UTC+0）
+Date reset: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Data reset: 00:00 (UTC+0）"
+"【Worldmove】多地區 J
+Multi-region J",,,,"Albania: Vodafone, Ireland: Vodafone, Meteor, Estonia: Elisa, Telia, Tele2, Austria: A1, Pakistan: Jazz, Bulgaria: Vivacom, Mobiltel, Telenor, Belgium: Proximus, Orange, Telenet, Iceland: Vodafone, Poland: Plus, Denmark: TDC, Telenor, Telia, Germany: Vodafone, O2, France: Bouygues, Orange, Finland: Elisa, Telia, DNA, Kazakhstan: Beeline, Tele2, Netherlands: KPN, Vodafone, Montenegro: MTEL, Kyrgyzstan: Beeline, Czech Republic: O2, Vodafone, Croatia: Tele2, VIP, Latvia: Bite, LMT, Lithuania: Telia, Bite, Tele2, Liechtenstein: FL1, Luxembourg: Tango, Orange, Romania: Digi, Vodafone, Orange, Malta: Melita, GO, Vodafone, United States: AT&T, Moldova: Orange, Moldcell, Norway: Telenor, Ice, Telia, Portugal: Optimus, MEO, Vodafone, Sweden: Telenor, Telia, Tele2, Switzerland: Sunrise, Salt, Serbia: Yettel, Cyprus: Epic, Slovakia: Orange, O2, Slovenia: Telemach, A1, Turkey: Turk Telekom, Vodafone, Turkcell, Ukraine: MTS, Kyivstar, Uzbekistan: Beeline, Spain: Movistar, Orange, Vodafone, Greece: Nova, Vodafone, New Zealand: Vodafone (One NZ), Hungary: Vodafone, Telenor, Israel: Pelephone, Hot Mobile, Italy: Vodafone, iliad, United Kingdom: Vodafone, EE, O2, Tunisia: Ooredoo Tunisie / Tunisie Telecom, Kuwait: Zain, Kuwait Telecom, Armenia: Vivacell, Belarus: Unitary velcom, Sri Lanka: Mobitel, India: Idea (Vi), Vodafone, Georgia: Geocell, Mobitel (Beeline), Faroe Islands: Faroese Telecom, Vodafone, Algeria: Orascom (djezzy), Oreedo, Australia: Optus, Vodafone, North Macedonia: VIP Mobile (A1), French Reunion: TELCO, Azerbaijan: Azercell, Bakcell, Qatar: Vodafone, Ooredoo, Andorra: Andorra Telecom, Bahrain: STC (Viva), Zain, Russia: Tele2, Beeline, Bosnia and Herzegovina: BH Telecom, Ghana: Airtel (Tigo), Tajikistan: TT Mobile (Megafon), Bangladesh: Banglalink, Gibraltar: Gibtelecom, Canada: Telus, Bell, SaskTel, Roger, WIND Mobile, Egypt: Etisalat / Orange Egypt (EMS), French Guiana: Bouygues, DigiCel, UAE: Etisalat, DU, Iraq: Korek Telecom, Saudi Arabia: Etisalat (Mobily), Isle of Man, Guernsey, Jersey: Manx, Sure, Morocco: Wana (INWI), Fiji: Vodafone, Laos: ETL Mobile, Nepal: Ncell, Nigeria: Glo, Airtel, ZAIN, Tanzania: ZAIN, Celtel Tanzania, Madagascar: Airtel Madagascar, Kenya: Zain, Celtel Kenya, Chad: Zain, Airtel, Celtel Chad, Democratic Republic of Congo: ZAIN, Gabon: ZAIN, Celtel, Malawi: Airtel Malawi Limited, Mexico: AT&T Mexico, Movistar, Republic of Congo: Airtel Congo Rep, Uganda: Airtel, Warid Uganda, Guadeloupe: Dauphin, Niger: Zain, CelTel, Brazil: TIM, Vivo, El Salvador: Telef El Salvador, Argentina: Personal, Movistar, Netherlands Antilles: Setel, Cayman Islands: LIME / Cable & Wirel, Montserrat: Cable & Wireless, Saint Kitts and Nevis: Cable & Wireless, Saint Lucia: C & W, Saint Vincent and the Grenadines: C & W, Barbados: C & W, Anguilla: C & W, Antigua and Barbuda: C & W, Turks and Caicos Islands: C & W, British Virgin Islands: C & W, Dominica: C & W, Grenada: C & W, Jamaica: C & W, Jordan: ZAIN, Colombia: Tigo, Paraguay: Nucleo S A, Tigo, Benin: Celtiis, Panama: Cable, Uruguay: Movistar, Mauritius: Chili, Cellplus Mobile, Zambia: Airtel, Zain, Celtel Zambia, Afghanistan: Roshan Afghanistan, Costa Rica: Telefonica Costa Rica, Ecuador: MOVISTAR/OteCel Ecuador, Peru: Movistar Peru, Mongolia: MobiCom Corporation",5G/4G,plus,Plus Telecom,"Albania, Ireland, Estonia, Austria, Pakistan, Bulgaria, Belgium, Iceland, Poland, Denmark, Germany, France, Finland, Kazakhstan, Netherlands, Montenegro, Kyrgyzstan, Czech Republic, Croatia, Latvia, Lithuania, Liechtenstein, Luxembourg, Romania, Malta, United States, Moldova, Norway, Portugal, Sweden, Switzerland, Serbia, Cyprus, Slovakia, Slovenia, Turkey, Ukraine, Uzbekistan, Spain, Greece, New Zealand, Hungary, Israel, Italy, United Kingdom, Tunisia, Kuwait, Armenia, Belarus, Sri Lanka, India, Georgia, Faroe Islands, Algeria, Australia, North Macedonia, French Réunion, Azerbaijan, Qatar, Andorra, Bahrain, Russia, Bosnia and Herzegovina, Ghana, Tajikistan, Bangladesh, Gibraltar, Canada, Egypt, French Guiana, UAE, Iraq, Saudi Arabia, Isle of Man, Guernsey, Jersey, Morocco, Fiji, Laos, Nepal, Nigeria, Tanzania, Madagascar, Kenya, Chad, Democratic Republic of the Congo, Gabon, Malawi, Mexico, Republic of the Congo, Uganda, Guadeloupe, Niger, Brazil, El Salvador, Argentina, Netherlands Antilles, Cayman Islands, Montserrat, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Barbados, Anguilla, Antigua and Barbuda, Turks and Caicos Islands, British Virgin Islands, Dominica, Grenada, Jamaica, Jordan, Colombia, Paraguay, Benin, Panama, Uruguay, Mauritius, Zambia, Afghanistan, Costa Rica, Ecuador, Peru, Mongolia.","*Dành cho sản phẩm dòng Nga: Khi kết nối mạng tại Nga, bạn cần chọn thủ công nhà mạng Beeline và chờ tin nhắn SMS từ nhà mạng. Nhấp vào liên kết trong tin nhắn, sau đó nhấp vào “Gỡ bỏ Hạn chế” trên trang (trong một số trường hợp có thể cần xác minh KYC). Sau khi quá trình hoàn tất thành công, hãy bật chuyển vùng dữ liệu để truy cập internet.","日期重置：24小時(不足1小時按1小時計)
+         流量重置：0時區0:00（UTC+0）
+Date reset: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Data reset: 00:00 (UTC+0）"
+"【Worldmove】多地區 TT
+Multi-Region TT",,,,"Hong Kong: 3HK, Macau: 3MAC, Mainland China: China Telecom / China Unicom, Taiwan: Chunghwa, Malaysia: Celcom, Digi, Thailand: DTAC, AIS, Philippines: Globe, Singapore: Singtel, Indonesia: Telkomsel, Korea: SK Telecom, New Zealand: Vodafone (One NZ), Australia: Optus, Vodafone, Vietnam: Vinaphone, Cambodia: Viettel/Metphone",5G/4G,plus,Plus Telecom,"Hong Kong, Macau, Mainland China, Taiwan, Malaysia, Thailand, Philippines, Singapore, Indonesia, South Korea, New Zealand, Australia, Vietnam, Cambodia
+",,"日期重置：24小時(不足1小時按1小時計)
+         流量重置：0時區0:00（UTC+0）
+Date reset: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Data reset: 00:00 (UTC+0）"
+【Worldmove】TRUE-Travel Asia399,,V,,"Australia: Optus AU, Telstra, vodafone AU, Macau: 3 Macau, CTM, Pakistan: Jazz, ZONG, Bahrain: BATELCO, Zain BH, Philippines: Globe Telecom-PH, Smart, Northern Mariana Islands: DOCOMO PACIFIC, IT&E, Kazakhstan: Beeline KZ, Tele2, South Korea: KOR SK Telecom, KT, Kyrgyzstan: Beeline KG, MEGA, Qatar: Ooredoo, vodafone, Kuwait: Ooredoo, ZAIN KW, Laos: ETL MOBILE, LAO GSM, Unitel, Malaysia: Digi, CELCOM, MAXIS, U MOBILE, Mongolia: MN MobiCom, MONGOLIA UNITEL LLC, Bangladesh: Banglalink, robi axiata, Nepal: Ncell, Nepal Telecom, Georgia: Cellfie, Japan: JP DOCOMO, KDDI, SoftBank, Saudi Arabia: stc, Zain KSA, Sri Lanka: DIALOG, Hutch, Mobitel LK, Taiwan: Chunghwa Telecom, Far EasTone, TW Mobile, Turkey: TR TURKCELL, Vodafone, Brunei: DSTCom, Uzbekistan: Beeline UZ, UZB Ucell, Hong Kong: 3, China Mobile HK, CSL, Singapore: SGP-M1, Singtel, StarHub, Armenia: Beeline AM, MTS ARM, Israel: Hot Mobile Ltd., Partner IL, India: IND airtel, Vi India, Indonesia: 3, INDOSAT, TELKOMSEL, XL, Jordan: Zain JO, Vietnam: Vietnamobile, VIETTEL, VN Mobifone, VN VINAPHONE, China: CHINA MOBILE, CHN-UNICOM",5G/4G,internet,TRUE,"Australia, Macau, Pakistan, Bahrain, Philippines, Northern Mariana Islands, Kazakhstan, South Korea, Kyrgyzstan, Qatar, Kuwait, Laos, Malaysia, Mongolia, Bangladesh, Nepal, Georgia, Japan, Saudi Arabia, Sri Lanka, Taiwan, Turkey, Brunei, Uzbekistan, Hong Kong, Singapore, Armenia, Israel, India, Indonesia, Jordan, Vietnam, China.","Kiểm tra dung lượng/Quay số kiểm tra dung lượng: *116*1#
+
+Thông tin gói cước:
+Dung lượng: 10 ngày dữ liệu không giới hạn, với tổng cộng 6GB dữ liệu tốc độ cao. Sau khi vượt quá giới hạn này, tốc độ sẽ giảm xuống còn 128kbps.
+Kích hoạt: Mã QR phải được quét để kích hoạt trong vòng 180 ngày kể từ khi đổi (quét là kích hoạt ngay lập tức).
+","天數：24小時
+Duration: 24 hours"
+【Worldmove】TRUE-Travel World899,,V,,"Albania: VODA AL, Argentina: AR - Movistar, UAE (including Dubai): du, Egypt: Orange EG, vodafone EG, Ireland: 3, IRL - METEOR, vodafone IE, Estonia: Tele2 EE, Telia, Austria: 3 AT, A1, Magenta-T, Australia: Optus AU, Telstra Mobile, vodafone AU, Macau: 3 Macau, CTM, Pakistan: Jazz, ZONG, Bahrain: BATELCO, Zain BH, Panama: Movistar, Brazil: VIVO, Belarus: BY VELCOM, Bulgaria: A1 Bulgaria, Telenor BG, Northern Ireland: 3 UK, EE, O2 - UK, vodafone UK, Belgium: BASE, Orange B, ProXimus, Iceland: NOVA IS, Vodafone, Puerto Rico: AT&T, Poland: Orange PL, Plus, T-Mobile.pl, Bosnia and Herzegovina: BH Mobile, Denmark: 3 DK, TDC, Telenor DK, Telia DK, Germany: o2 - de, Telekom.de, vodafone.de, Russia: Beeline, MegaFon RUS, MTS RUS, t2, Ecuador: Movistar, France: F SFR, F-Bouygues Telecom, Free, Orange F, Faroe Islands: Foroya Tele, French Guiana: F-Orange, Vatican City: I TIM, ILIAD, vodafone IT, WINDTRE, Philippines: Globe Telecom-PH, Smart, Fiji: FJ VODAFONE, Finland: FI DNA, FI elisa, Telia, Colombia: Movistar, Greenland: Tusass, Guadeloupe: F-Orange, Northern Mariana Islands: DOCOMO PACIFIC, IT&E, Kazakhstan: Beeline KZ, Tele2, South Korea: KOR SK Telecom, KT, Netherlands: NL KPN, vodafone NL, Kyrgyzstan: Beeline KG, MEGA, Canada: Bell, Rogers Wireless, SaskTel, TELUS, Videotron, Ghana: GH Vodafone, Czech Republic: O2-CZ, T-Mobile CZ, Vodafone CZ, Qatar: Ooredoo, Vodafone, Kuwait: Ooredoo, ZAIN KW, Croatia: HT HR, Tele2 HR, Latvia: BITE LV, LV LMT, Tele2 LV, Laos: ETL MOBILE NETWORK, LAO GSM, Unitel, Lithuania: LT BITE GSM, Tele2 LT, Telia LT, Liechtenstein: FL1, Salt.li, Swisscom, Luxembourg: L Orange-LU, L TANGO, POST, Romania: RO ORANGE, RO Vodafone ROM, Malta: epic, Malaysia: Digi, MY CELCOM, MY MAXIS, U MOBILE, Martinique: F-Orange, United States (including Hawaii): AT&T, T-Mobile, US Virgin Islands: AT&T, Mongolia: MN MobiCom, MONGOLIA UNITEL LLC, Bangladesh: Banglalink, robi axiata, Moldova: Orange MD, Morocco: inwi, Monaco: F SFR, F-Bouygues Telecom, Free, Orange F, Mozambique: VodaCom-MZ, Mexico: Movistar, South Africa: VodaCom-SA, Nepal: Ncell, Nepal Telecom, Norway: N Telenor, Telia, Portugal: NOS, vodafone P, Georgia: Cellfie, Japan: JP DOCOMO, KDDI, SoftBank, Sweden: 3 SE, Tele2, Telenor SE, TELIA S, Switzerland: Salt, Sunrise, Swisscom, Serbia: Telenor SRB, Senegal: Free, Cyprus: epic, PrimeTel PLC, Saudi Arabia: stc, Zain KSA, Saint Barthélemy: F-Orange, Saint Martin (French): F-Orange, San Marino: I TIM, ILIAD, vodafone IT, WINDTRE, Sri Lanka: DIALOG, Hutch, Mobitel LK, Slovakia: O2 - SK, Orange SK, Telekom SK, Slovenia: A1 SI, TELEMACH, Scotland: 3 UK, EE, O2 - UK, vodafone UK, Tajikistan: TCELL, Taiwan: Chunghwa Telecom, Far EasTone, TW Mobile, Tanzania: VodaCom, Turkey: TR TURKCELL, Vodafone Türkiye, Wales: 3 UK, EE, O2 - UK, vodafone UK, Brunei: DSTCom, Ukraine: UA-KYIVSTAR, Uzbekistan: Beeline UZ, UZB Ucell, Spain: Movistar, Orange SP, vodafone ES, Greece: GR COSMOTE, vodafone GR, Hong Kong: 3, China Mobile HK, CSL, Singapore: SGP-M1, Singtel, StarHub, New Zealand: 2degrees, Spark NZ, vodafone NZ, Hungary: Telekom HU, Telenor HU, vodafone HU, Armenia: Beeline AM, MTS ARM, Israel: Hot Mobile Ltd., Partner IL, Italy: I TIM, ILIAD, vodafone IT, WINDTRE, India: IND airtel, Vi India, Indonesia: 3, IND INDOSAT, IND TELKOMSEL, IND XL, United Kingdom: 3 UK, EE, O2 - UK, vodafone UK, Jordan: Zain JO, Vietnam: Vietnamobile, VIETTEL, VN Mobifone, VN VINAPHONE, China: CHINA MOBILE, CHN-UNICOM",4G,internet,TRUE,"Albania, Argentina, UAE, Egypt, Ireland, Estonia, Austria, Australia, Macau, Pakistan, Bahrain, Panama, Brazil, Belarus, Bulgaria, Northern Ireland, Belgium, Iceland, Puerto Rico, Poland, Bosnia and Herzegovina, Denmark, Germany, Russia, Ecuador, France, Faroe Islands, French Guiana, Vatican City, Philippines, Fiji, Finland, Colombia, Greenland, Guadeloupe, Northern Mariana Islands, Kazakhstan, South Korea, Netherlands, Kyrgyzstan, Canada, Ghana, Czech Republic, Qatar, Kuwait, Croatia, Latvia, Laos, Lithuania, Liechtenstein, Luxembourg, Romania, Malta, Malaysia, Martinique, United States, US Virgin Islands, Mongolia, Bangladesh, Moldova, Morocco, Monaco, Mozambique, Mexico, South Africa, Nepal, Norway, Portugal, Georgia, Japan, Sweden, Switzerland, Serbia, Senegal, Cyprus, Saudi Arabia, Saint Barthélemy, Saint Martin (French), San Marino, Sri Lanka, Slovakia, Slovenia, Scotland, Tajikistan, Taiwan, Tanzania, Turkey, Wales, Brunei, Ukraine, Uzbekistan, Spain, Greece, Hong Kong, Singapore, New Zealand, Hungary, Armenia, Israel, Italy, India, Indonesia, United Kingdom, Jordan, Vietnam, China.","*Dành cho sản phẩm dòng Nga: Khi kết nối mạng tại Nga, bạn cần chọn thủ công nhà mạng Beeline và chờ tin nhắn SMS từ nhà mạng. Nhấp vào liên kết trong tin nhắn, sau đó nhấp vào “Gỡ bỏ Hạn chế” trên trang (trong một số trường hợp có thể cần xác minh KYC). Sau khi quá trình hoàn tất thành công, hãy bật chuyển vùng dữ liệu để truy cập internet.
+
+Kiểm tra dung lượng/Quay số kiểm tra dung lượng: *116*1#
+
+Thông tin gói cước:
+Dung lượng: 15 ngày dữ liệu không giới hạn, với tổng cộng 6GB dữ liệu tốc độ cao. Sau khi vượt quá giới hạn này, tốc độ sẽ giảm xuống còn 128kbps.
+Kích hoạt: Mã QR phải được quét để kích hoạt trong vòng 180 ngày kể từ khi đổi (quét là kích hoạt ngay lập tức).
+*The QR code must be scanned for activation within 180 days after redemption (scan to activate immediately).","Data reset 00:00   (UTC +0)/
+Date reset00:00   (UTC +0)"
+"【Worldmove】O2歐盟, 30天, 35GB
+O2 EU, 30 days, 35GB","Gọi & Nhắn tin:
+500 phút gọi trong khu vực EU.
+Gọi và nhắn tin nội hạt Vương quốc Anh không giới hạn, nhận cuộc gọi miễn phí.",V,,（Europe）O2,5G/4G,Auto Detect,O2,"Austria, Azores, Belgium, Bulgaria, Canary Islands, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, French Guiana, Germany, Gibraltar, Greece, Guadeloupe, Guernsey, Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Latvia, Liechtenstein, Lithuania, Luxembourg, Madeira, Malta, Martinique, Mayotte, Monaco, Netherlands, Norway, Poland, Portugal, Reunion Island, Romania, Saint Martin, San Marino, Slovakia, Slovenia, Spain, Sweden, Switzerland, United Kingdom, Vatican City.","(Cấm cài đặt ở khu vực không thuộc vùng phủ sóng, có thể dẫn đến không sử dụng được, không được hoàn tiền hoặc đổi trả)
+
+Thông tin chi tiết gói cước:
+Kích hoạt: Kích hoạt có hiệu lực ngay lập tức sau khi đổi mã QR. Cấm cài đặt ở khu vực không thuộc vùng phủ sóng.
+Dung lượng & Thời hạn: Trong khu vực phủ sóng, bạn nhận được 30 ngày sử dụng với 35GB dung lượng data (50GB có sẵn ở Vương quốc Anh).
+Gọi & Nhắn tin:
+500 phút gọi trong khu vực EU.
+Gọi và nhắn tin nội hạt Vương quốc Anh không giới hạn, nhận cuộc gọi miễn phí.
+Lưu ý tại Vương quốc Anh: Các cuộc gọi chỉ giới hạn trong phạm vi Vương quốc Anh và không thể gọi đến các số điện thoại không phải nội hạt.
+Lưu ý chung: Vui lòng không sử dụng các dịch vụ ngoài gói cước, nếu không bạn có thể bị tính phí và bị ngưng dịch vụ.
+Để kiểm tra số điện thoại (số Vương quốc Anh):
+Gửi tin nhắn SMS với từ khóa NUMBER đến số 2020.","Date reset英國時間自然日 UK local time, calendar day (UTC+0)"
+"【Worldmove】歐洲A
+ Europe A",,,,"Ireland: eir / Vodafone IE, Estonia: Tele2 / Telia, Austria: A1 / Drei / T-Mobile AT, Bulgaria: A1 / mtel / vivacom, Belgium: BASE / Orange / Proximus, Iceland: Nova / Síminn, Poland: Orange PL / Play / Plus, Denmark: 3 DK / TDC / Telenor / Telia, Germany: O2 / Vodafone DE, French West Indies: Orange, Finland: DNA / Elisa, Netherlands: KPN / Vodafone NL, Czech Republic: O2 CZ / Vodafone CZ, Croatia: A1 / Tele2, Latvia: LMT / Tele2, Lithuania: Telia / Tele2, Liechtenstein: Orange / Telecom LI, Réunion: Orange, Luxembourg: Orange / POST / Tango, Romania: Orange RO / Telekom RO / Vodafone RO, Malta: GO / Vodafone MT, Norway: Telia / Telenor, Portugal: MEO / NOS / Vodafone PT, Sweden: 3 SE / Telenor / Telia, Cyprus: CYTA / MTN / PrimeTel, Slovakia: Orange SK / O2 SK, Slovenia: A1 / Telemach / Telekom SI, Spain: Movistar / Orange ES / Vodafone ES / Yoigo, Greece: Cosmote / Vodafone GR / WIND, Hungary: Telenor HU / Vodafone HU, Italy: iliad / TIM / Vodafone IT / WINDTRE, United Kingdom: EE / O2 / Three / Vodafone UK, Gibraltar: Gibtel",5G/4G,Wbdata,Wbdata,"Austria, Belgium, Bulgaria, Iceland, Poland, Denmark, Germany, French West Indies, Finland, Netherlands, Czech Republic, Croatia, Latvia, Lithuania, Liechtenstein, Réunion, Luxembourg, Romania, Malta, Norway, Portugal, Sweden, Cyprus, Slovakia, Slovenia, Spain, Greece, Hungary, Italy, United Kingdom, Gibraltar, Ireland, Estonia",Lưu ý: Không bao gồm Pháp,"Số ngày: 24 giờ (thời gian dưới 1 giờ sẽ được làm tròn thành 1 giờ)
+
+Đặt lại (Reset): Ngày dương lịch dựa trên múi giờ của quốc gia kích hoạt gói cước."
+"【Worldmove】歐洲B
+Europe B",,,,"Austria: Hutchison Drei / T-Mobile, Belgium: Telenet (BASE) / Orange, Bulgaria: Yettel / BTC Vivacom, Croatia: Telemach / A1, Cyprus: CYTA / Epic, Czech Republic: Vodafone / O2, Denmark: Telenor / Telia, Estonia: Telia / Tele2, Finland: DNA / Telia, France: Bouygues / Free Mobile, Germany: Vodafone / O2, Greece: Vodafone / Wind, Hungary: Yettel / Vodafone, Iceland: Nova / Siminn, Ireland: Three Ireland, Italy: iliad (Free) / Wind, Latvia: Tele2 / LMT, Lithuania: Tele2 / Telia, Luxembourg: POST / Orange, Malta: Go Mobile / Melita, Norway: Telia (NetCom) / Telenor, Poland: Plus / P4, Portugal: NOS / Vodafone, Romania: RCS / Orange, Slovakia: Orange / O2, Slovenia: Mobitel (Telekom) / Telemach, Spain: Vodafone / Movistar, Sweden: Telenor / Telia, United Kingdom: EE / O2, Switzerland: Swisscom, Turkey: Turkcell, Liechtenstein: Telecom FL / 2 roam",5G/4G,internet,KPN,Austria、Belgium、Bulgaria、Croatia、Cyprus、Czech 、Republic、Denmark、Estonia、Finland、France、Germany、Greece、Hungary、Iceland、Ireland、Italy、Latvia、Lithuania、Luxembourg、Malta、Norway、Poland、Portugal、Romania、Slovakia、Slovenia、Spain、Sweden、United Kingdom、Switzerland、Turkey、Liechtenstein,Lưu ý: Không bao gồm Hà Lan.,"Số ngày: 24 giờ (thời gian dưới 1 giờ sẽ được làm tròn thành 1 giờ)
+
+Đặt lại (Reset): Ngày dương lịch dựa trên múi giờ của quốc gia kích hoạt gói cước."
+"【Worldmove】歐洲C
+ Europe C",,,,"Albania: Vodafone, Ireland: Meteor / Vodafone, Estonia: Tele2 / Telia / Elisa, Austria: A1, Bulgaria: Telenor / Mobiltel / Vivacom, Belgium: Orange / Telenet / Proximus, Iceland: Vodafone, Poland: Plus, Denmark: TDC / Telenor / Telia, Germany: O2 / Vodafone, France: Orange / Bouygues, Finland: DNA / Telia / Elisa, Netherlands: KPN / Vodafone, Montenegro: MTEL, Czech Republic: O2 / Vodafone, Croatia: VIP / Tele2, Latvia: LMT / Bite, Lithuania: Telia / Tele2 / Bite, Liechtenstein: FL1, Luxembourg: Orange / Tango, Romania: Orange / Vodafone / DIGI, Malta: Vodafone / Melita / GO, Moldova: Orange / Moldcell, Norway: Telia / Telenor / ICE, Portugal: Vodafone / NOS / MEO, Sweden: Telia / Tele2 / Telenor, Switzerland: Sunrise / Salt, Serbia: Yettel, Cyprus: Epic, Slovakia: O2 / Orange, Slovenia: A1 / Telemach, Turkey: Türk Telekom / Vodafone, Ukraine: MTS / KyivStar, Spain: Movistar / Orange / Vodafone, Greece: Vodafone / Nova, Hungary: Vodafone / Telenor, Italy: iliad / Vodafone, Vatican City: iliad / Vodafone, United Kingdom: O2 / EE / Vodafone",5G/4G,plus,Plus Telecom,Albania、Ireland、Estonia、Austria、Bulgaria、Belgium、Iceland、Poland、Denmark、Germany、France、Finland、Netherlands、Montenegro、Czech Republic、Croatia、Latvia、Lithuania、Liechtenstein、Luxembourg、Romania、Malta、Moldova、Norway、Portugal、Sweden、Switzerland、Serbia、Cyprus、Slovakia、Slovenia、Turkey、Ukraine、Spain、Greece、Hungary、Italy、Vatican City、United Kingdom,,"Số ngày: 24 giờ (thời gian dưới 1 giờ sẽ được làm tròn thành 1 giờ)
+
+Đặt lại (Reset): Ngày dương lịch dựa trên múi giờ của quốc gia kích hoạt gói cước."
+"【Worldmove】歐洲E 
+ Europe E",,,,"France: Orange, Austria: Three, Denmark: Three, Ireland: Three, Italy: Three, Sweden: Three, United Kingdom: Hutchison 3G UK, Israel: Partner",5G/4G,mobile.three.com.hk,3HK,"United Kingdom, France, Austria, Denmark, Ireland, Israel, Italy, Sweden",,"Số ngày: 24 giờ (thời gian dưới 1 giờ sẽ được làm tròn thành 1 giờ)
+
+Đặt lại (Reset): Ngày dương lịch dựa trên múi giờ của quốc gia kích hoạt gói cước."
+"【Worldmove】全球, 365天, 15GB, 128kbps
+Global, 365 Days, 15GB, 128kbps",,,,Auto Detect,5G/4G/3G,Plus,Plus Telecom,"
+
+Ireland, Estonia, Austria, Bulgaria, Belgium, Iceland, Poland, Pakistan, Denmark, Germany, France, Finland, Netherlands, Croatia, Latvia, Lithuania, Romania, Malta, United States, Norway, Portugal, Sweden, Switzerland, Cyprus, Turkey, Ukraine, Spain, Greece, Israel, Italy, United Kingdom, Montenegro, New Zealand, Tunisia, Kuwait, Sri Lanka, India, Georgia, Faroe Islands, Algeria, Australia, French Reunion, Qatar, Brazil, Bahrain, Russia, Bosnia and Herzegovina, Ghana, Bangladesh, Gibraltar, Canada, Egypt, French Guiana, UAE, Iraq, Saudi Arabia, Isle of Man, Guernsey, Jersey, Morocco, Nepal, Nigeria, Bosnia and Herzegovina, Tanzania, Madagascar, Kenya, Gabon, Mexico, Guadeloupe, El Salvador, Argentina, Netherlands Antilles, Cayman Islands, Montserrat, Saint Kitts and Nevis, Saint Lucia, Saint Vincent and the Grenadines, Barbados, Anguilla, Antigua and Barbuda, Turks & Caicos Islands, British Virgin Islands, Dominica, Grenada, Jamaica, Colombia, Benin, Panama, Uruguay, South Africa, Hong Kong, Macau, Mainland China, Taiwan, Malaysia, Thailand, Philippines, Singapore, Indonesia, Korea, New Zealand, Australia, Japan, Cambodia","*Dành cho sản phẩm dòng Nga: Khi kết nối mạng tại Nga, bạn cần chọn thủ công nhà mạng Beeline và chờ tin nhắn SMS từ nhà mạng. Nhấp vào liên kết trong tin nhắn, sau đó nhấp vào “Gỡ bỏ Hạn chế” trên trang (trong một số trường hợp có thể cần xác minh KYC). Sau khi quá trình hoàn tất thành công, hãy bật chuyển vùng dữ liệu để truy cập internet.","Số ngày: 24 giờ (thời gian dưới 1 giờ sẽ được làm tròn thành 1 giờ)
+
+Đặt lại (Reset): Ngày dương lịch dựa trên múi giờ của quốc gia kích hoạt gói cước.
+                               "
+"【Worldmove】阿曼
+Oman",,,,Ooredoo,5G/4G,Plus,Plus Telecom,Oman,,"Số ngày: 24 giờ (thời gian dưới 1 giờ sẽ được làm tròn thành 1 giờ)
+
+Đặt lại (Reset): Ngày dương lịch dựa trên múi giờ của quốc gia kích hoạt gói cước."
+"【Worldmove】中國內地
+Mainland China",,,,China Mobile、China Telecom、China Unicom,5G/4G,mobile.three.com.hk,3HK,Mainland China,,"Data reset 00:00 Taiwan（UTC +8）/ 
+Date reset00:00 Taiwan（UTC +8）"
+"【Worldmove】馬爾地夫-40USD
+Dhiraagu (MDV)-40USD","150 phút gọi nội hạt + 150 tin nhắn SMS nội hạt, và số dư tín dụng 6,50 USD (có thể gọi trực tiếp đến nhiều nơi trên toàn cầu, hầu hết các điểm đến có giá khoảng 0,20–0,40 USD mỗi phút).",V,V,Dhiraagu,	4G/3G,internet.dhimobile,Dhiraagu,Maldives,"Phủ sóng 10 ngày với 20GB dữ liệu, 150 phút gọi nội hạt + 150 tin nhắn SMS nội hạt, và số dư tín dụng 6,50 USD (có thể gọi trực tiếp đến nhiều nơi trên toàn cầu, hầu hết các điểm đến có giá khoảng 0,20–0,40 USD mỗi phút).
+Để kích hoạt: Quay số 123 khi đến Maldives.
+Kiểm tra dung lượng data: Gửi tin nhắn SMS với nội dung ""myusage"" đến số 727.
+Kiểm tra số điện thoại: Quay số *2#.
+Kích hoạt SIM/eSIM: Mã QR phải được quét và kích hoạt trong vòng 30 ngày kể từ ngày đổi.","Data reset 00:00   (UTC +0)/
+Date reset00:00   (UTC +0)"
+"【Worldmove】馬爾地夫-50USD
+Dhiraagu (MDV)-50USD","300 phút gọi nội hạt + 300 tin nhắn SMS nội hạt.
+Số dư tín dụng 9,50 USD (có thể gọi trực tiếp đến nhiều nơi trên toàn cầu, hầu hết các điểm đến có giá khoảng 0,20–0,40 USD mỗi phút).",V,V,Dhiraagu,	4G/3G,internet.dhimobile,Dhiraagu,Maldives,"Phủ sóng 30 ngày với 30GB dữ liệu chung + 70GB dữ liệu mạng xã hội (WhatsApp, WeChat, Facebook, Instagram, Viber, Snapchat, X, Threads).
+300 phút gọi nội hạt + 300 tin nhắn SMS nội hạt.
+Số dư tín dụng 9,50 USD (có thể gọi trực tiếp đến nhiều nơi trên toàn cầu, hầu hết các điểm đến có giá khoảng 0,20–0,40 USD mỗi phút).
+Để kích hoạt: Quay số 123 khi đến Maldives.
+Kiểm tra dung lượng data: Gửi tin nhắn SMS với nội dung ""myusage"" đến số 727.
+Kiểm tra số điện thoại: Quay số *2#.
+Kích hoạt SIM/eSIM: Mã QR phải được quét và kích hoạt trong vòng 30 ngày kể từ ngày đổi.","Data reset 00:00   (UTC +0)/
+Date reset00:00   (UTC +0)"
+"【Worldmove】日韓通用
+Japan, Korea",,,,"(Japan): Rakuten, Softbank, (Korea): LG, SKT",5G/4G,mobile.three.com.hk,3HK,"Japan、Korea
+",,"Data reset 00:00 Taiwan（UTC +8）/ 
+Date reset00:00 Taiwan（UTC +8）"
+"【Worldmove】亞太多地區A
+APAC Multi-region A",,,,"Japan: Rakuten, Softbank, Docomo, Korea: SK Telecom, LG, Singapore: Simba, Starhub, Malaysia: Digi, Celcom, U Mobile, Thailand: AIS, True Move, Indonesia: Telkomsel, XL (4G), Philippines: Globe, Smart, Vietnam: Vietnamobile, Vinaphone, Cambodia: Metfone, Smart, Australia: Telstra, New Zealand: Spark, Mainland China: China Mobile, China Unicom, China Telecom (4G), Hong Kong: 3, Macau: 3, Taiwan: Chunghwa",5G/4G,mobile.three.com.hk	,3HK,"
+Japan、Korea、Singapore、Malaysia、Thailand、Indonesia、Philippines、Vietnam、Cambodia、Australia、New Zealand、Mainland China、Hong Kong、Macau、Taiwan
+",,"天數：24小時(不足1小時按1小時計)
+重置：東八區0:00（UTC+8）
+Duration: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Reset: 00:00 (UTC+8)"
+"【Worldmove】亞太多地區B
+APAC Multi-region B",,,,"Japan: Rakuten / Softbank / Docomo, Korea: SK Telecom / LG, Singapore: Simba / Starhub, Malaysia: Digi / Celcom / U Mobile, Thailand: AIS / True Move, Indonesia: Telkomsel / XL (4G), Philippines: Globe, Smart, Vietnam: Vietnamobile / Vinaphone, Cambodia: Metfone, Smart, Australia: Telstra, New Zealand: Spark",5G/4G,mobile.three.com.hk	,3HK,"
+Japan、Korea、Singapore、Malaysia、Indonesia、Thailand、Philippines、Vietnam、Cambodia、 Australia、New Zealand",,"天數：24小時(不足1小時按1小時計)
+重置：東八區0:00（UTC+8）
+Duration: 24 hours (any time less than 1 hour will be rounded up to 1 hour)
+Reset: 00:00 (UTC+8)"
+"【Worldmove】CTE（中國+英國）-22/50/120 GB
+CTE（CN+UK）-22/50/120 GB",Có,V,V,"
+Auto Detect",5G/4G,everywhere,CTExcel (EE),"
+Mainland China, United Kingdom, Austria, Belgium, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Finland, France, Germany, Gibraltar, Greece, Hungary, Iceland, Isle of Man, Italy, Jersey, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Republic of Ireland, Romania, San Marino, Slovakia, Slovenia, Spain, Sweden","Các gói dữ liệu 30 ngày:
+22GB Data:
+22GB dữ liệu ở Trung Quốc Đại Lục + Vương quốc Anh.
+5GB dữ liệu chuyển vùng EU.
+500 phút gọi nội hạt Vương quốc Anh.
+50GB Data:
+50GB dữ liệu ở Trung Quốc Đại Lục + Vương quốc Anh.
+8GB dữ liệu chuyển vùng EU.
+2000 phút gọi nội hạt Vương quốc Anh.
+Gọi quốc tế không giới hạn từ Vương quốc Anh đến các quốc gia: Trung Quốc Đại Lục, Hồng Kông, Ma Cao, Đài Loan, Nhật Bản, Hàn Quốc, Úc, Mỹ, Canada, Ấn Độ, Singapore, Malaysia, Thái Lan, Pakistan, Bangladesh.
+120GB Data:
+120GB dữ liệu ở Trung Quốc Đại Lục + Vương quốc Anh.
+12GB dữ liệu chuyển vùng EU.
+Gọi nội hạt Vương quốc Anh không giới hạn.
+Gọi quốc tế không giới hạn từ Vương quốc Anh đến các quốc gia: Trung Quốc Đại Lục, Hồng Kông, Ma Cao, Đài Loan, Nhật Bản, Hàn Quốc, Úc, Mỹ, Canada, Ấn Độ, Singapore, Malaysia, Thái Lan, Pakistan, Bangladesh.
+Hướng dẫn kích hoạt & Sử dụng:
+Kích hoạt:
+Phải được kích hoạt (quét mã để kích hoạt ngay lập tức) bên ngoài Trung Quốc Đại Lục, Hồng Kông và Ma Cao.
+Mã QR phải được quét và kích hoạt trong vòng 30 ngày kể từ khi đổi.
+Kiểm tra:
+Nên quay số 888 sau khi cài đặt eSIM. Bạn sẽ nhận được một tin nhắn SMS xác nhận đã kích hoạt, sau đó có thể mang đến điểm đến để sử dụng.
+Để kiểm tra lưu lượng/số dư: Ở Vương quốc Anh, gửi tin nhắn SMS với nội dung BAL đến số 888.
+Dịch vụ khách hàng: Gọi 888.","天數：24小時
+Duration: 24 hours"
+【Worldmove】Vodafone Travel M/XL/XXL,Có,V,V,（Europe）自動/Automatic,5G/4G,"APN：airtelwap.es 
+用戶名/username：wap@wap 
+密碼/password：wap125",Vodafone,"Belgium, France, Germany, Italy, Luxembourg, Netherlands, Denmark, Ireland, Greece, Portugal, Spain, Austria, Finland, Sweden, Cyprus, Czech Republic, Estonia, Hungary, Latvia, Lithuania, Malta, Poland, Slovakia, Slovenia, Bulgaria, Romania, Croatia, Iceland, Liechtenstein, Norway, Switzerland, Türkiye, Kosovo, Vatican City, Monaco, United Kingdom, Isle of Man, Saint Martin, Gibraltar","Các gói cước (Coverage Area - Khu vực phủ sóng):
+M: 27 ngày sử dụng 13GB dữ liệu, 50 phút gọi khu vực EU.
+XL: 27 ngày sử dụng 26GB dữ liệu, 100 phút gọi khu vực EU.
+XXL: 27 ngày sử dụng 40GB dữ liệu, 200 phút gọi khu vực EU.
+Lưu ý quan trọng:
+Sau khi đổi thành mã QR, ngày sử dụng sẽ bắt đầu được tính.
+Khi quét mã để cài đặt, bạn cần nhập mã xác nhận (mã này sẽ hiển thị trên trang web lúc đổi mã), không cần nhập mã PIN.
+Kiểm tra:
+Kiểm tra số điện thoại: *138#
+Kiểm tra dung lượng data: *128#4",Date reset(日期重置):西班牙時間自然日Calendar day in Spain time（UTC+1）

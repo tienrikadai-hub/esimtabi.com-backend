@@ -1,0 +1,639 @@
+{
+	"info": {
+		"_postman_id": "ctv-api-collection",
+		"name": "CTV API Collection",
+		"description": "Collection for testing CTV (Collaborator) API endpoints",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "CTV Authentication",
+			"item": [
+				{
+					"name": "CTV Login",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"email\": \"ctv@example.com\",\n  \"password\": \"password123\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/ctv/login",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "login"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CTV Logout",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{ctv_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/ctv/logout",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "logout"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CTV Profile",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{ctv_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/ctv/me",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "me"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CTV Change Password",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{ctv_token}}"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"current_password\": \"oldpassword\",\n  \"password\": \"newpassword123\",\n  \"password_confirmation\": \"newpassword123\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/ctv/change-password",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "change-password"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "CTV Dashboard",
+			"item": [
+				{
+					"name": "Dashboard Overview",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{ctv_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/ctv/dashboard/overview?period=month",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "dashboard", "overview"],
+							"query": [
+								{
+									"key": "period",
+									"value": "month"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Dashboard Charts",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{ctv_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/ctv/dashboard/charts?period=week&type=revenue",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "dashboard", "charts"],
+							"query": [
+								{
+									"key": "period",
+									"value": "week"
+								},
+								{
+									"key": "type",
+									"value": "revenue"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "CTV Products",
+			"item": [
+				{
+					"name": "Get All Products",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{ctv_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/ctv/products?page=1&per_page=20",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "products"],
+							"query": [
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "per_page",
+									"value": "20"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Products by Country",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{ctv_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/ctv/products/by-country?country=Vietnam",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "products", "by-country"],
+							"query": [
+								{
+									"key": "country",
+									"value": "Vietnam"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Product Detail",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{ctv_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/ctv/products/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "products", "1"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Pricing Comparison",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{ctv_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/ctv/products/pricing-comparison",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "products", "pricing-comparison"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "CTV Orders",
+			"item": [
+				{
+					"name": "Get Orders",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{ctv_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/ctv/orders?status=pending&page=1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "orders"],
+							"query": [
+								{
+									"key": "status",
+									"value": "pending"
+								},
+								{
+									"key": "page",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Order",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{ctv_token}}"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"esim_id\": 1,\n  \"quantity\": 2,\n  \"customer_name\": \"Nguyen Van A\",\n  \"customer_email\": \"customer@example.com\",\n  \"customer_phone\": \"0123456789\",\n  \"notes\": \"Đơn hàng cho khách VIP\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/ctv/orders",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "orders"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Order Detail",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{ctv_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/ctv/orders/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "orders", "1"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Order Status",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{ctv_token}}"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"status\": \"cancelled\",\n  \"reason\": \"Khách hàng yêu cầu hủy\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/ctv/orders/1/status",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "orders", "1", "status"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Order Statistics",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{ctv_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/ctv/orders/statistics",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "orders", "statistics"]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "CTV Wallet",
+			"item": [
+				{
+					"name": "Get Wallet Balance",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{ctv_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/ctv/wallet/balance",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "wallet", "balance"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Wallet Transactions",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{ctv_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/ctv/wallet/transactions?type=credit&page=1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "wallet", "transactions"],
+							"query": [
+								{
+									"key": "type",
+									"value": "credit"
+								},
+								{
+									"key": "page",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Request Top-up",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{ctv_token}}"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"amount\": 1000000,\n  \"payment_method\": \"bank_transfer\",\n  \"notes\": \"Nạp tiền để mua eSIM\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/ctv/wallet/topup",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "wallet", "topup"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Wallet Statistics",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{ctv_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/ctv/wallet/statistics?period=month",
+							"host": ["{{base_url}}"],
+							"path": ["api", "ctv", "wallet", "statistics"],
+							"query": [
+								{
+									"key": "period",
+									"value": "month"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Admin CTV Management",
+			"item": [
+				{
+					"name": "Get All Collaborators",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/admin/collaborators?search=&status=active&page=1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "admin", "collaborators"],
+							"query": [
+								{
+									"key": "search",
+									"value": ""
+								},
+								{
+									"key": "status",
+									"value": "active"
+								},
+								{
+									"key": "page",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Collaborator",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"Nguyen Van CTV\",\n  \"email\": \"ctv@example.com\",\n  \"phone\": \"0987654321\",\n  \"password\": \"password123\",\n  \"commission_rate\": 5.0,\n  \"status\": \"active\",\n  \"address\": \"123 ABC Street, Ho Chi Minh City\",\n  \"notes\": \"CTV mới được tạo bởi admin\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/admin/collaborators",
+							"host": ["{{base_url}}"],
+							"path": ["api", "admin", "collaborators"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Collaborator Detail",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/admin/collaborators/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "admin", "collaborators", "1"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Collaborator",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"name\": \"Nguyen Van CTV Updated\",\n  \"commission_rate\": 7.5,\n  \"status\": \"active\",\n  \"notes\": \"Đã cập nhật thông tin CTV\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/admin/collaborators/1",
+							"host": ["{{base_url}}"],
+							"path": ["api", "admin", "collaborators", "1"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Collaborator Wallet",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							},
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"amount\": 500000,\n  \"type\": \"add\",\n  \"description\": \"Admin nạp tiền cho CTV\"\n}"
+						},
+						"url": {
+							"raw": "{{base_url}}/api/admin/collaborators/1/wallet",
+							"host": ["{{base_url}}"],
+							"path": ["api", "admin", "collaborators", "1", "wallet"]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CTV Statistics",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer {{admin_token}}"
+							}
+						],
+						"url": {
+							"raw": "{{base_url}}/api/admin/collaborators/statistics",
+							"host": ["{{base_url}}"],
+							"path": ["api", "admin", "collaborators", "statistics"]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://localhost:8000",
+			"type": "string"
+		},
+		{
+			"key": "ctv_token",
+			"value": "",
+			"type": "string"
+		},
+		{
+			"key": "admin_token",
+			"value": "",
+			"type": "string"
+		}
+	]
+}

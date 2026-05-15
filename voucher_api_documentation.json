@@ -1,0 +1,352 @@
+{
+  "info": {
+    "name": "Voucher API Collection",
+    "description": "API documentation for voucher management system",
+    "version": "1.0.0",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "List Vouchers",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/vouchers",
+          "host": ["{{base_url}}"],
+          "path": ["api", "vouchers"]
+        },
+        "description": "Lấy danh sách tất cả voucher"
+      },
+      "response": [
+        {
+          "name": "Success Response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/vouchers",
+              "host": ["{{base_url}}"],
+              "path": ["api", "vouchers"]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [],
+          "cookie": [],
+          "body": "{\n  \"success\": true,\n  \"data\": [\n    {\n      \"id\": 1,\n      \"code\": \"DISCOUNT10\",\n      \"type\": \"percent\",\n      \"value_percent\": 10,\n      \"value_fixed\": null,\n      \"min_order_value\": 100000,\n      \"max_discount\": 50000,\n      \"usage_limit\": 100,\n      \"used_count\": 25,\n      \"start_date\": \"2025-01-01\",\n      \"end_date\": \"2025-12-31\",\n      \"is_active\": true,\n      \"applicable_packages\": [\"WM_000010\", \"WM_000020\"],\n      \"created_at\": \"2025-01-15T10:30:00Z\",\n      \"updated_at\": \"2025-01-15T10:30:00Z\"\n    }\n  ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "Create Voucher",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"code\": \"NEWDISCOUNT\",\n  \"type\": \"percent\",\n  \"value_percent\": 15,\n  \"value_fixed\": null,\n  \"min_order_value\": 200000,\n  \"max_discount\": 100000,\n  \"usage_limit\": 50,\n  \"start_date\": \"2025-02-01\",\n  \"end_date\": \"2025-02-28\",\n  \"is_active\": true,\n  \"applicable_packages\": [\"WM_000010\", \"WM_000015\"]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/api/vouchers",
+          "host": ["{{base_url}}"],
+          "path": ["api", "vouchers"]
+        },
+        "description": "Tạo voucher mới"
+      }
+    },
+    {
+      "name": "Show Voucher",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/vouchers/:id",
+          "host": ["{{base_url}}"],
+          "path": ["api", "vouchers", ":id"],
+          "variable": [
+            {
+              "key": "id",
+              "value": "1",
+              "description": "ID của voucher"
+            }
+          ]
+        },
+        "description": "Lấy thông tin chi tiết voucher"
+      }
+    },
+    {
+      "name": "Update Voucher",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"code\": \"UPDATED_DISCOUNT\",\n  \"type\": \"fixed\",\n  \"value_percent\": null,\n  \"value_fixed\": 25000,\n  \"min_order_value\": 150000,\n  \"max_discount\": null,\n  \"usage_limit\": 75,\n  \"start_date\": \"2025-01-01\",\n  \"end_date\": \"2025-06-30\",\n  \"is_active\": true,\n  \"applicable_packages\": [\"WM_000010\", \"WM_000020\", \"WM_000030\"]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/api/vouchers/:id",
+          "host": ["{{base_url}}"],
+          "path": ["api", "vouchers", ":id"],
+          "variable": [
+            {
+              "key": "id",
+              "value": "1",
+              "description": "ID của voucher"
+            }
+          ]
+        },
+        "description": "Cập nhật thông tin voucher"
+      }
+    },
+    {
+      "name": "Delete Voucher",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{base_url}}/api/vouchers/:id",
+          "host": ["{{base_url}}"],
+          "path": ["api", "vouchers", ":id"],
+          "variable": [
+            {
+              "key": "id",
+              "value": "1",
+              "description": "ID của voucher"
+            }
+          ]
+        },
+        "description": "Xóa voucher"
+      }
+    },
+    {
+      "name": "Check Voucher",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"code\": \"DISCOUNT10\",\n  \"total_price\": 500000,\n  \"package_code\": \"WM_000010\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/api/vouchers/check",
+          "host": ["{{base_url}}"],
+          "path": ["api", "vouchers", "check"]
+        },
+        "description": "Kiểm tra tính hợp lệ của voucher"
+      },
+      "response": [
+        {
+          "name": "Valid Voucher",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"code\": \"DISCOUNT10\",\n  \"total_price\": 500000,\n  \"package_code\": \"WM_000010\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/vouchers/check",
+              "host": ["{{base_url}}"],
+              "path": ["api", "vouchers", "check"]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [],
+          "cookie": [],
+          "body": "{\n  \"success\": true,\n  \"message\": \"Voucher hợp lệ\",\n  \"data\": {\n    \"voucher\": {\n      \"id\": 1,\n      \"code\": \"DISCOUNT10\",\n      \"type\": \"percent\",\n      \"value_percent\": 10,\n      \"applicable_packages\": [\"WM_000010\", \"WM_000020\"]\n    },\n    \"discount_amount\": 50000,\n    \"final_price\": 450000\n  }\n}"
+        },
+        {
+          "name": "Invalid Voucher",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"code\": \"INVALID\",\n  \"total_price\": 500000,\n  \"package_code\": \"WM_000010\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/vouchers/check",
+              "host": ["{{base_url}}"],
+              "path": ["api", "vouchers", "check"]
+            }
+          },
+          "status": "Bad Request",
+          "code": 400,
+          "_postman_previewlanguage": "json",
+          "header": [],
+          "cookie": [],
+          "body": "{\n  \"success\": false,\n  \"message\": \"Voucher không hợp lệ, đã hết hạn hoặc không áp dụng cho gói này\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Apply Voucher",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"code\": \"DISCOUNT10\",\n  \"order_id\": 123\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/api/vouchers/apply",
+          "host": ["{{base_url}}"],
+          "path": ["api", "vouchers", "apply"]
+        },
+        "description": "Áp dụng voucher cho đơn hàng"
+      },
+      "response": [
+        {
+          "name": "Success Apply",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"code\": \"DISCOUNT10\",\n  \"order_id\": 123\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/vouchers/apply",
+              "host": ["{{base_url}}"],
+              "path": ["api", "vouchers", "apply"]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [],
+          "cookie": [],
+          "body": "{\n  \"success\": true,\n  \"message\": \"Voucher đã được áp dụng thành công\",\n  \"data\": {\n    \"order\": {\n      \"id\": 123,\n      \"total_price\": 500000,\n      \"discount_amount\": 50000,\n      \"final_price\": 450000,\n      \"voucher_code\": \"DISCOUNT10\"\n    }\n  }\n}"
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8000",
+      "type": "string"
+    },
+    {
+      "key": "token",
+      "value": "your_auth_token_here",
+      "type": "string"
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ]
+}

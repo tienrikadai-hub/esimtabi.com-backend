@@ -1,0 +1,632 @@
+[
+    {
+        "name": "Australia",
+        "cca2": "AU",
+        "cca3": "AUS",
+        "region": "Oceania",
+        "subregion": "Australia and New Zealand",
+        "emoji": "🇦🇺",
+        "flag_url": "https://flagcdn.com/w320/au.png"
+    },
+    {
+        "name": "Austria",
+        "cca2": "AT",
+        "cca3": "AUT",
+        "region": "Europe",
+        "subregion": "Central Europe",
+        "emoji": "🇦🇹",
+        "flag_url": "https://flagcdn.com/w320/at.png"
+    },
+    {
+        "name": "Belgium",
+        "cca2": "BE",
+        "cca3": "BEL",
+        "region": "Europe",
+        "subregion": "Western Europe",
+        "emoji": "🇧🇪",
+        "flag_url": "https://flagcdn.com/w320/be.png"
+    },
+    {
+        "name": "Brazil",
+        "cca2": "BR",
+        "cca3": "BRA",
+        "region": "Americas",
+        "subregion": "South America",
+        "emoji": "🇧🇷",
+        "flag_url": "https://flagcdn.com/w320/br.png"
+    },
+    {
+        "name": "Bulgaria",
+        "cca2": "BG",
+        "cca3": "BGR",
+        "region": "Europe",
+        "subregion": "Southeast Europe",
+        "emoji": "🇧🇬",
+        "flag_url": "https://flagcdn.com/w320/bg.png"
+    },
+    {
+        "name": "Cambodia",
+        "cca2": "KH",
+        "cca3": "KHM",
+        "region": "Asia",
+        "subregion": "Southeast Asia",
+        "emoji": "🇰🇭",
+        "flag_url": "https://flagcdn.com/w320/kh.png"
+    },
+    {
+        "name": "Canada",
+        "cca2": "CA",
+        "cca3": "CAN",
+        "region": "Americas",
+        "subregion": "North America",
+        "emoji": "🇨🇦",
+        "flag_url": "https://flagcdn.com/w320/ca.png"
+    },
+    {
+        "name": "Chile",
+        "cca2": "CL",
+        "cca3": "CHL",
+        "region": "Americas",
+        "subregion": "South America",
+        "emoji": "🇨🇱",
+        "flag_url": "https://flagcdn.com/w320/cl.png"
+    },
+    {
+        "name": "China",
+        "cca2": "CN",
+        "cca3": "CHN",
+        "region": "Asia",
+        "subregion": "East Asia",
+        "emoji": "🇨🇳",
+        "flag_url": "https://flagcdn.com/w320/cn.png"
+    },
+    {
+        "name": "Colombia",
+        "cca2": "CO",
+        "cca3": "COL",
+        "region": "Americas",
+        "subregion": "South America",
+        "emoji": "🇨🇴",
+        "flag_url": "https://flagcdn.com/w320/co.png"
+    },
+    {
+        "name": "Costa Rica",
+        "cca2": "CR",
+        "cca3": "CRI",
+        "region": "Americas",
+        "subregion": "Central America",
+        "emoji": "🇨🇷",
+        "flag_url": "https://flagcdn.com/w320/cr.png"
+    },
+    {
+        "name": "Croatia",
+        "cca2": "HR",
+        "cca3": "HRV",
+        "region": "Europe",
+        "subregion": "Southeast Europe",
+        "emoji": "🇭🇷",
+        "flag_url": "https://flagcdn.com/w320/hr.png"
+    },
+    {
+        "name": "Cyprus",
+        "cca2": "CY",
+        "cca3": "CYP",
+        "region": "Europe",
+        "subregion": "Southern Europe",
+        "emoji": "🇨🇾",
+        "flag_url": "https://flagcdn.com/w320/cy.png"
+    },
+    {
+        "name": "Czechia",
+        "cca2": "CZ",
+        "cca3": "CZE",
+        "region": "Europe",
+        "subregion": "Central Europe",
+        "emoji": "🇨🇿",
+        "flag_url": "https://flagcdn.com/w320/cz.png"
+    },
+    {
+        "name": "Denmark",
+        "cca2": "DK",
+        "cca3": "DNK",
+        "region": "Europe",
+        "subregion": "Northern Europe",
+        "emoji": "🇩🇰",
+        "flag_url": "https://flagcdn.com/w320/dk.png"
+    },
+    {
+        "name": "Egypt",
+        "cca2": "EG",
+        "cca3": "EGY",
+        "region": "Africa",
+        "subregion": "Northern Africa",
+        "emoji": "🇪🇬",
+        "flag_url": "https://flagcdn.com/w320/eg.png"
+    },
+    {
+        "name": "Estonia",
+        "cca2": "EE",
+        "cca3": "EST",
+        "region": "Europe",
+        "subregion": "Northern Europe",
+        "emoji": "🇪🇪",
+        "flag_url": "https://flagcdn.com/w320/ee.png"
+    },
+    {
+        "name": "Finland",
+        "cca2": "FI",
+        "cca3": "FIN",
+        "region": "Europe",
+        "subregion": "Northern Europe",
+        "emoji": "🇫🇮",
+        "flag_url": "https://flagcdn.com/w320/fi.png"
+    },
+    {
+        "name": "France",
+        "cca2": "FR",
+        "cca3": "FRA",
+        "region": "Europe",
+        "subregion": "Western Europe",
+        "emoji": "🇫🇷",
+        "flag_url": "https://flagcdn.com/w320/fr.png"
+    },
+    {
+        "name": "Germany",
+        "cca2": "DE",
+        "cca3": "DEU",
+        "region": "Europe",
+        "subregion": "Western Europe",
+        "emoji": "🇩🇪",
+        "flag_url": "https://flagcdn.com/w320/de.png"
+    },
+    {
+        "name": "Greece",
+        "cca2": "GR",
+        "cca3": "GRC",
+        "region": "Europe",
+        "subregion": "Southern Europe",
+        "emoji": "🇬🇷",
+        "flag_url": "https://flagcdn.com/w320/gr.png"
+    },
+    {
+        "name": "Hong Kong",
+        "cca2": "HK",
+        "cca3": "HKG",
+        "region": "Asia",
+        "subregion": "Eastern Asia",
+        "emoji": "🇭🇰",
+        "flag_url": "https://flagcdn.com/w320/hk.png"
+    },
+    {
+        "name": "Hungary",
+        "cca2": "HU",
+        "cca3": "HUN",
+        "region": "Europe",
+        "subregion": "Central Europe",
+        "emoji": "🇭🇺",
+        "flag_url": "https://flagcdn.com/w320/hu.png"
+    },
+    {
+        "name": "Iceland",
+        "cca2": "IS",
+        "cca3": "ISL",
+        "region": "Europe",
+        "subregion": "Northern Europe",
+        "emoji": "🇮🇸",
+        "flag_url": "https://flagcdn.com/w320/is.png"
+    },
+    {
+        "name": "India",
+        "cca2": "IN",
+        "cca3": "IND",
+        "region": "Asia",
+        "subregion": "Southern Asia",
+        "emoji": "🇮🇳",
+        "flag_url": "https://flagcdn.com/w320/in.png"
+    },
+    {
+        "name": "Indonesia",
+        "cca2": "ID",
+        "cca3": "IDN",
+        "region": "Asia",
+        "subregion": "Southeast Asia",
+        "emoji": "🇮🇩",
+        "flag_url": "https://flagcdn.com/w320/id.png"
+    },
+    {
+        "name": "Ireland",
+        "cca2": "IE",
+        "cca3": "IRL",
+        "region": "Europe",
+        "subregion": "Northern Europe",
+        "emoji": "🇮🇪",
+        "flag_url": "https://flagcdn.com/w320/ie.png"
+    },
+    {
+        "name": "Israel",
+        "cca2": "IL",
+        "cca3": "ISR",
+        "region": "Asia",
+        "subregion": "Western Asia",
+        "emoji": "🇮🇱",
+        "flag_url": "https://flagcdn.com/w320/il.png"
+    },
+    {
+        "name": "Italy",
+        "cca2": "IT",
+        "cca3": "ITA",
+        "region": "Europe",
+        "subregion": "Southern Europe",
+        "emoji": "🇮🇹",
+        "flag_url": "https://flagcdn.com/w320/it.png"
+    },
+    {
+        "name": "Japan",
+        "cca2": "JP",
+        "cca3": "JPN",
+        "region": "Asia",
+        "subregion": "Eastern Asia",
+        "emoji": "🇯🇵",
+        "flag_url": "https://flagcdn.com/w320/jp.png"
+    },
+    {
+        "name": "Kazakhstan",
+        "cca2": "KZ",
+        "cca3": "KAZ",
+        "region": "Asia",
+        "subregion": "Central Asia",
+        "emoji": "🇰🇿",
+        "flag_url": "https://flagcdn.com/w320/kz.png"
+    },
+    {
+        "name": "Korea",
+        "cca2": "KR",
+        "cca3": "KOR",
+        "region": "Asia",
+        "subregion": "Eastern Asia",
+        "emoji": "🇰🇷",
+        "flag_url": "https://flagcdn.com/w320/kr.png"
+    },
+    {
+        "name": "Laos",
+        "cca2": "LA",
+        "cca3": "LAO",
+        "region": "Asia",
+        "subregion": "Southeast Asia",
+        "emoji": "🇱🇦",
+        "flag_url": "https://flagcdn.com/w320/la.png"
+    },
+    {
+        "name": "Latvia",
+        "cca2": "LV",
+        "cca3": "LVA",
+        "region": "Europe",
+        "subregion": "Northern Europe",
+        "emoji": "🇱🇻",
+        "flag_url": "https://flagcdn.com/w320/lv.png"
+    },
+    {
+        "name": "Lithuania",
+        "cca2": "LT",
+        "cca3": "LTU",
+        "region": "Europe",
+        "subregion": "Northern Europe",
+        "emoji": "🇱🇹",
+        "flag_url": "https://flagcdn.com/w320/lt.png"
+    },
+    {
+        "name": "Luxembourg",
+        "cca2": "LU",
+        "cca3": "LUX",
+        "region": "Europe",
+        "subregion": "Western Europe",
+        "emoji": "🇱🇺",
+        "flag_url": "https://flagcdn.com/w320/lu.png"
+    },
+    {
+        "name": "Macau",
+        "cca2": "MO",
+        "cca3": "MAC",
+        "region": "Asia",
+        "subregion": "Eastern Asia",
+        "emoji": "🇲🇴",
+        "flag_url": "https://flagcdn.com/w320/mo.png"
+    },
+    {
+        "name": "Malaysia",
+        "cca2": "MY",
+        "cca3": "MYS",
+        "region": "Asia",
+        "subregion": "Southeast Asia",
+        "emoji": "🇲🇾",
+        "flag_url": "https://flagcdn.com/w320/my.png"
+    },
+    {
+        "name": "Malta",
+        "cca2": "MT",
+        "cca3": "MLT",
+        "region": "Europe",
+        "subregion": "Southern Europe",
+        "emoji": "🇲🇹",
+        "flag_url": "https://flagcdn.com/w320/mt.png"
+    },
+    {
+        "name": "Mexico",
+        "cca2": "MX",
+        "cca3": "MEX",
+        "region": "Americas",
+        "subregion": "North America",
+        "emoji": "🇲🇽",
+        "flag_url": "https://flagcdn.com/w320/mx.png"
+    },
+    {
+        "name": "Mongolia",
+        "cca2": "MN",
+        "cca3": "MNG",
+        "region": "Asia",
+        "subregion": "Eastern Asia",
+        "emoji": "🇲🇳",
+        "flag_url": "https://flagcdn.com/w320/mn.png"
+    },
+    {
+        "name": "Myanmar",
+        "cca2": "MM",
+        "cca3": "MMR",
+        "region": "Asia",
+        "subregion": "Southeast Asia",
+        "emoji": "🇲🇲",
+        "flag_url": "https://flagcdn.com/w320/mm.png"
+    },
+    {
+        "name": "Nepal",
+        "cca2": "NP",
+        "cca3": "NPL",
+        "region": "Asia",
+        "subregion": "Southern Asia",
+        "emoji": "🇳🇵",
+        "flag_url": "https://flagcdn.com/w320/np.png"
+    },
+    {
+        "name": "Netherlands",
+        "cca2": "NL",
+        "cca3": "NLD",
+        "region": "Europe",
+        "subregion": "Western Europe",
+        "emoji": "🇳🇱",
+        "flag_url": "https://flagcdn.com/w320/nl.png"
+    },
+    {
+        "name": "New Zealand",
+        "cca2": "NZ",
+        "cca3": "NZL",
+        "region": "Oceania",
+        "subregion": "Australia and New Zealand",
+        "emoji": "🇳🇿",
+        "flag_url": "https://flagcdn.com/w320/nz.png"
+    },
+    {
+        "name": "Norway",
+        "cca2": "NO",
+        "cca3": "NOR",
+        "region": "Europe",
+        "subregion": "Northern Europe",
+        "emoji": "🇳🇴",
+        "flag_url": "https://flagcdn.com/w320/no.png"
+    },
+    {
+        "name": "Pakistan",
+        "cca2": "PK",
+        "cca3": "PAK",
+        "region": "Asia",
+        "subregion": "Southern Asia",
+        "emoji": "🇵🇰",
+        "flag_url": "https://flagcdn.com/w320/pk.png"
+    },
+    {
+        "name": "Peru",
+        "cca2": "PE",
+        "cca3": "PER",
+        "region": "Americas",
+        "subregion": "South America",
+        "emoji": "🇵🇪",
+        "flag_url": "https://flagcdn.com/w320/pe.png"
+    },
+    {
+        "name": "Philippines",
+        "cca2": "PH",
+        "cca3": "PHL",
+        "region": "Asia",
+        "subregion": "Southeast Asia",
+        "emoji": "🇵🇭",
+        "flag_url": "https://flagcdn.com/w320/ph.png"
+    },
+    {
+        "name": "Poland",
+        "cca2": "PL",
+        "cca3": "POL",
+        "region": "Europe",
+        "subregion": "Central Europe",
+        "emoji": "🇵🇱",
+        "flag_url": "https://flagcdn.com/w320/pl.png"
+    },
+    {
+        "name": "Portugal",
+        "cca2": "PT",
+        "cca3": "PRT",
+        "region": "Europe",
+        "subregion": "Southern Europe",
+        "emoji": "🇵🇹",
+        "flag_url": "https://flagcdn.com/w320/pt.png"
+    },
+    {
+        "name": "Romania",
+        "cca2": "RO",
+        "cca3": "ROU",
+        "region": "Europe",
+        "subregion": "Southeast Europe",
+        "emoji": "🇷🇴",
+        "flag_url": "https://flagcdn.com/w320/ro.png"
+    },
+    {
+        "name": "Russia",
+        "cca2": "RU",
+        "cca3": "RUS",
+        "region": "Europe",
+        "subregion": "Eastern Europe",
+        "emoji": "🇷🇺",
+        "flag_url": "https://flagcdn.com/w320/ru.png"
+    },
+    {
+        "name": "Saudi Arabia",
+        "cca2": "SA",
+        "cca3": "SAU",
+        "region": "Asia",
+        "subregion": "Western Asia",
+        "emoji": "🇸🇦",
+        "flag_url": "https://flagcdn.com/w320/sa.png"
+    },
+    {
+        "name": "Serbia",
+        "cca2": "RS",
+        "cca3": "SRB",
+        "region": "Europe",
+        "subregion": "Southeast Europe",
+        "emoji": "🇷🇸",
+        "flag_url": "https://flagcdn.com/w320/rs.png"
+    },
+    {
+        "name": "Singapore",
+        "cca2": "SG",
+        "cca3": "SGP",
+        "region": "Asia",
+        "subregion": "Southeast Asia",
+        "emoji": "🇸🇬",
+        "flag_url": "https://flagcdn.com/w320/sg.png"
+    },
+    {
+        "name": "Slovakia",
+        "cca2": "SK",
+        "cca3": "SVK",
+        "region": "Europe",
+        "subregion": "Central Europe",
+        "emoji": "🇸🇰",
+        "flag_url": "https://flagcdn.com/w320/sk.png"
+    },
+    {
+        "name": "Slovenia",
+        "cca2": "SI",
+        "cca3": "SVN",
+        "region": "Europe",
+        "subregion": "Central Europe",
+        "emoji": "🇸🇮",
+        "flag_url": "https://flagcdn.com/w320/si.png"
+    },
+    {
+        "name": "Spain",
+        "cca2": "ES",
+        "cca3": "ESP",
+        "region": "Europe",
+        "subregion": "Southern Europe",
+        "emoji": "🇪🇸",
+        "flag_url": "https://flagcdn.com/w320/es.png"
+    },
+    {
+        "name": "Sri Lanka",
+        "cca2": "LK",
+        "cca3": "LKA",
+        "region": "Asia",
+        "subregion": "Southern Asia",
+        "emoji": "🇱🇰",
+        "flag_url": "https://flagcdn.com/w320/lk.png"
+    },
+    {
+        "name": "Sweden",
+        "cca2": "SE",
+        "cca3": "SWE",
+        "region": "Europe",
+        "subregion": "Northern Europe",
+        "emoji": "🇸🇪",
+        "flag_url": "https://flagcdn.com/w320/se.png"
+    },
+    {
+        "name": "Switzerland",
+        "cca2": "CH",
+        "cca3": "CHE",
+        "region": "Europe",
+        "subregion": "Western Europe",
+        "emoji": "🇨🇭",
+        "flag_url": "https://flagcdn.com/w320/ch.png"
+    },
+    {
+        "name": "Taiwan",
+        "cca2": "TW",
+        "cca3": "TWN",
+        "region": "Asia",
+        "subregion": "Eastern Asia",
+        "emoji": "🇹🇼",
+        "flag_url": "https://flagcdn.com/w320/tw.png"
+    },
+    {
+        "name": "Thailand",
+        "cca2": "TH",
+        "cca3": "THA",
+        "region": "Asia",
+        "subregion": "Southeast Asia",
+        "emoji": "🇹🇭",
+        "flag_url": "https://flagcdn.com/w320/th.png"
+    },
+    {
+        "name": "Turkey",
+        "cca2": "TR",
+        "cca3": "TUR",
+        "region": "Asia",
+        "subregion": "Western Asia",
+        "emoji": "🇹🇷",
+        "flag_url": "https://flagcdn.com/w320/tr.png"
+    },
+    {
+        "name": "Ukraine",
+        "cca2": "UA",
+        "cca3": "UKR",
+        "region": "Europe",
+        "subregion": "Eastern Europe",
+        "emoji": "🇺🇦",
+        "flag_url": "https://flagcdn.com/w320/ua.png"
+    },
+    {
+        "name": "United Arab Emirates",
+        "cca2": "AE",
+        "cca3": "ARE",
+        "region": "Asia",
+        "subregion": "Western Asia",
+        "emoji": "🇦🇪",
+        "flag_url": "https://flagcdn.com/w320/ae.png"
+    },
+    {
+        "name": "United Kingdom",
+        "cca2": "GB",
+        "cca3": "GBR",
+        "region": "Europe",
+        "subregion": "Northern Europe",
+        "emoji": "🇬🇧",
+        "flag_url": "https://flagcdn.com/w320/gb.png"
+    },
+    {
+        "name": "United States",
+        "cca2": "US",
+        "cca3": "USA",
+        "region": "Americas",
+        "subregion": "North America",
+        "emoji": "🇺🇸",
+        "flag_url": "https://flagcdn.com/w320/us.png"
+    },
+    {
+        "name": "Vietnam",
+        "cca2": "VN",
+        "cca3": "VNM",
+        "region": "Asia",
+        "subregion": "Southeast Asia",
+        "emoji": "🇻🇳",
+        "flag_url": "https://flagcdn.com/w320/vn.png"
+    }
+]

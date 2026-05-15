@@ -1,0 +1,11 @@
+wmproduct_id,apn_setting,telecom_info,note_attention,coverage_list,mapping_status
+WM-J2-AIS399-T6-4D,internet,AIS Thailand,"Khởi động lại thiết bị sau khi cài đặt eSIM. Đảm bảo bật Data Roaming.",Thailand,active
+WM-VN-VIETTEL-5GB,mobile.vndata,Viettel Vietnam,"Không cần bật Data Roaming. Tự động kết nối sau 2-3 phút.","Vietnam",active
+WM-ASIA-MULTI-10GB,internet,Multiple Carriers,"Hỗ trợ nhiều nhà mạng. Thiết bị sẽ tự chọn mạng tốt nhất.","Vietnam, Thailand, Singapore, Malaysia, Indonesia",active
+WM-EU-VODAFONE-3GB,internet,Vodafone Europe,"Bật Data Roaming. Có thể mất 5-10 phút để kích hoạt.","France, Germany, Italy, Spain, UK",active
+WM-US-TMOBILE-UNLIM,fast.t-mobile.com,T-Mobile USA,"Unlimited data với tốc độ cao. Không giới hạn băng thông.","United States",active
+WM-JP-SOFTBANK-7D,internet,SoftBank Japan,"Chỉ dùng cho data. Không hỗ trợ gọi điện và SMS.","Japan",active
+WM-KR-SKT-30D,lte.sktelecom.com,SK Telecom Korea,"Tốc độ 4G LTE. Hỗ trợ hotspot tethering.","South Korea",active
+WM-GLOBAL-WORLD,internet,Global Network,"Gói toàn cầu. Kiểm tra danh sách quốc gia được hỗ trợ.","Worldwide - 150+ countries",active
+WM-CN-UNICOM-8GB,3gnet,China Unicom,"Không bao gồm Hong Kong và Macau. VPN được khuyến nghị.","China Mainland",active
+WM-AU-TELSTRA-15GB,telstra.internet,Telstra Australia,"Tốc độ cao không giới hạn. Hỗ trợ 5G tại các khu vực có sẵn.","Australia, New Zealand",active

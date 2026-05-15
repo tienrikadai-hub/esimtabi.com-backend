@@ -1,0 +1,78 @@
+{
+    "info": {
+        "name": "Order Usage API",
+        "description": "API documentation for checking eSIM usage",
+        "version": "1.0.0",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Check eSIM Usage",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Authorization",
+                        "value": "Bearer {{token}}",
+                        "type": "text"
+                    },
+                    {
+                        "key": "Accept",
+                        "value": "application/json",
+                        "type": "text"
+                    }
+                ],
+                "url": {
+                    "raw": "{{base_url}}/api/orders/:id/check-usage",
+                    "host": ["{{base_url}}"],
+                    "path": ["api", "orders", ":id", "check-usage"],
+                    "variable": [
+                        {
+                            "key": "id",
+                            "value": "3898",
+                            "description": "ID của đơn hàng (Primary ID)"
+                        }
+                    ]
+                },
+                "description": "Kiểm tra dung lượng và trạng thái eSIM từ nhà cung cấp. Yêu cầu đăng nhập và chỉ chủ đơn hàng mới có quyền xem."
+            },
+            "response": [
+                {
+                    "name": "Success Response",
+                    "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Authorization",
+                                "value": "Bearer {{token}}"
+                            }
+                        ],
+                        "url": {
+                            "raw": "{{base_url}}/api/orders/3898/check-usage",
+                            "host": ["{{base_url}}"],
+                            "path": ["api", "orders", "3898", "check-usage"]
+                        }
+                    },
+                    "status": "OK",
+                    "code": 200,
+                    "_postman_previewlanguage": "json",
+                    "header": [],
+                    "cookie": [],
+                    "body": "{\n    \"iccid\": \"89862100772600001730\",\n    \"simStatus\": 2,\n    \"esimStatus\": 2,\n    \"useSDate\": 1738661125000,\n    \"useEDate\": 1739266320000,\n    \"totalUsage\": 524288000,\n    \"remainingUsage\": 104857600,\n    \"itemList\": [\n        {\n            \"usageDate\": \"20260204\",\n            \"totalUsage\": 157286400\n        },\n        {\n            \"usageDate\": \"20260205\",\n            \"totalUsage\": 262144000\n        }\n    ],\n    \"resultcode\": \"000\",\n    \"resultmsg\": \"Success\"\n}"
+                }
+            ]
+        }
+    ],
+    "variable": [
+        {
+            "key": "base_url",
+            "value": "http://localhost:8000",
+            "type": "string"
+        },
+        {
+            "key": "token",
+            "value": "your_auth_token_here",
+            "type": "string"
+        }
+    ]
+}

@@ -1,0 +1,591 @@
+{
+  "info": {
+    "name": "APN Management API - Complete Collection",
+    "description": "Complete API collection for APN management system with all endpoints and test scenarios",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "version": "1.0.0"
+  },
+  "item": [
+    {
+      "name": "1. Authentication",
+      "description": "Login to get authentication token",
+      "item": [
+        {
+          "name": "Login (Get Token)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "// Save token to environment variable",
+                  "if (pm.response.code === 200) {",
+                  "    var jsonData = pm.response.json();",
+                  "    if (jsonData.token) {",
+                  "        pm.environment.set('token', jsonData.token);",
+                  "        console.log('Token saved:', jsonData.token);",
+                  "    }",
+                  "}",
+                  "",
+                  "// Test response",
+                  "pm.test('Status code is 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "pm.test('Response has token', function () {",
+                  "    var jsonData = pm.response.json();",
+                  "    pm.expect(jsonData).to.have.property('token');",
+                  "});"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"admin@example.com\",\n  \"password\": \"password\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/login",
+              "host": ["{{base_url}}"],
+              "path": ["api", "login"]
+            },
+            "description": "Login to get authentication token. Update email and password with your credentials."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "2. Public APIs (No Auth Required)",
+      "description": "Public APIs that don't require authentication",
+      "item": [
+        {
+          "name": "Get APN by wmproduct_id",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test('Status code is 200 or 404', function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 404]);",
+                  "});",
+                  "",
+                  "if (pm.response.code === 200) {",
+                  "    pm.test('Response has APN data', function () {",
+                  "        var jsonData = pm.response.json();",
+                  "        pm.expect(jsonData).to.have.property('wmproduct_id');",
+                  "        pm.expect(jsonData).to.have.property('apn_setting');",
+                  "    });",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/apns/wmproduct/WM-VN-VIETTEL-5GB",
+              "host": ["{{base_url}}"],
+              "path": ["api", "apns", "wmproduct", "WM-VN-VIETTEL-5GB"]
+            },
+            "description": "Get APN information by wmproduct_id (Public API - No authentication required). Returns 404 if not found."
+          },
+          "response": []
+        },
+        {
+          "name": "Get APN by wmproduct_id (Not Found)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test('Status code is 404', function () {",
+                  "    pm.response.to.have.status(404);",
+                  "});",
+                  "",
+                  "pm.test('Response has error message', function () {",
+                  "    var jsonData = pm.response.json();",
+                  "    pm.expect(jsonData).to.have.property('message');",
+                  "});"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/apns/wmproduct/NON_EXISTENT_ID",
+              "host": ["{{base_url}}"],
+              "path": ["api", "apns", "wmproduct", "NON_EXISTENT_ID"]
+            },
+            "description": "Test case for non-existent wmproduct_id. Should return 404."
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "3. Admin APIs - CRUD Operations",
+      "description": "Admin APIs for Create, Read, Update, Delete operations (Requires authentication)",
+      "item": [
+        {
+          "name": "Get All APNs (Paginated)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test('Status code is 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "pm.test('Response has pagination data', function () {",
+                  "    var jsonData = pm.response.json();",
+                  "    pm.expect(jsonData).to.have.property('data');",
+                  "    pm.expect(jsonData).to.have.property('current_page');",
+                  "    pm.expect(jsonData).to.have.property('per_page');",
+                  "    pm.expect(jsonData).to.have.property('total');",
+                  "});",
+                  "",
+                  "// Save first APN id for other tests",
+                  "if (pm.response.code === 200) {",
+                  "    var jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.length > 0) {",
+                  "        pm.environment.set('apn_id', jsonData.data[0].id);",
+                  "        pm.environment.set('test_wmproduct_id', jsonData.data[0].wmproduct_id);",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/apns?per_page=15&page=1",
+              "host": ["{{base_url}}"],
+              "path": ["api", "apns"],
+              "query": [
+                {
+                  "key": "per_page",
+                  "value": "15",
+                  "description": "Items per page"
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "description": "Page number"
+                },
+                {
+                  "key": "wmproduct_id",
+                  "value": "WM-VN-VIETTEL-5GB",
+                  "disabled": true,
+                  "description": "Filter by wmproduct_id"
+                }
+              ]
+            },
+            "description": "Get all APNs with pagination. Can filter by wmproduct_id."
+          },
+          "response": []
+        },
+        {
+          "name": "Get APN by ID",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test('Status code is 200 or 404', function () {",
+                  "    pm.expect(pm.response.code).to.be.oneOf([200, 404]);",
+                  "});",
+                  "",
+                  "if (pm.response.code === 200) {",
+                  "    pm.test('Response has APN data', function () {",
+                  "        var jsonData = pm.response.json();",
+                  "        pm.expect(jsonData).to.have.property('id');",
+                  "        pm.expect(jsonData).to.have.property('wmproduct_id');",
+                  "    });",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/apns/{{apn_id}}",
+              "host": ["{{base_url}}"],
+              "path": ["api", "apns", "{{apn_id}}"]
+            },
+            "description": "Get APN details by ID. Uses apn_id from environment variable."
+          },
+          "response": []
+        },
+        {
+          "name": "Create APN",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test('Status code is 201', function () {",
+                  "    pm.response.to.have.status(201);",
+                  "});",
+                  "",
+                  "pm.test('Response has success message', function () {",
+                  "    var jsonData = pm.response.json();",
+                  "    pm.expect(jsonData).to.have.property('message');",
+                  "    pm.expect(jsonData).to.have.property('data');",
+                  "});",
+                  "",
+                  "// Save created APN id",
+                  "if (pm.response.code === 201) {",
+                  "    var jsonData = pm.response.json();",
+                  "    if (jsonData.data && jsonData.data.id) {",
+                  "        pm.environment.set('created_apn_id', jsonData.data.id);",
+                  "    }",
+                  "}"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"wmproduct_id\": \"WM-TEST-{{$timestamp}}\",\n  \"apn_setting\": \"internet\",\n  \"telecom_info\": \"Test Telecom\",\n  \"note_attention\": \"This is a test APN created via Postman\",\n  \"coverage_list\": \"Test Country\",\n  \"mapping_status\": \"active\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/apns",
+              "host": ["{{base_url}}"],
+              "path": ["api", "apns"]
+            },
+            "description": "Create a new APN. Uses timestamp to ensure unique wmproduct_id."
+          },
+          "response": []
+        },
+        {
+          "name": "Create APN (Validation Error)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test('Status code is 422', function () {",
+                  "    pm.response.to.have.status(422);",
+                  "});",
+                  "",
+                  "pm.test('Response has validation errors', function () {",
+                  "    var jsonData = pm.response.json();",
+                  "    pm.expect(jsonData).to.have.property('errors');",
+                  "});"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"apn_setting\": \"internet\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/apns",
+              "host": ["{{base_url}}"],
+              "path": ["api", "apns"]
+            },
+            "description": "Test validation error - missing required wmproduct_id. Should return 422."
+          },
+          "response": []
+        },
+        {
+          "name": "Update APN",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test('Status code is 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "pm.test('Response has success message', function () {",
+                  "    var jsonData = pm.response.json();",
+                  "    pm.expect(jsonData).to.have.property('message');",
+                  "    pm.expect(jsonData).to.have.property('data');",
+                  "});",
+                  "",
+                  "pm.test('Data was updated', function () {",
+                  "    var jsonData = pm.response.json();",
+                  "    pm.expect(jsonData.data.apn_setting).to.include('updated');",
+                  "});"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}",
+                "type": "text"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"apn_setting\": \"internet.updated\",\n  \"telecom_info\": \"Updated Telecom Info\",\n  \"note_attention\": \"Updated via Postman at {{$timestamp}}\",\n  \"coverage_list\": \"Updated Coverage\",\n  \"mapping_status\": \"active\"\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/apns/{{created_apn_id}}",
+              "host": ["{{base_url}}"],
+              "path": ["api", "apns", "{{created_apn_id}}"]
+            },
+            "description": "Update an existing APN. Uses created_apn_id from environment."
+          },
+          "response": []
+        },
+        {
+          "name": "Delete APN",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test('Status code is 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "pm.test('Response has success message', function () {",
+                  "    var jsonData = pm.response.json();",
+                  "    pm.expect(jsonData).to.have.property('message');",
+                  "    pm.expect(jsonData.message).to.include('deleted');",
+                  "});"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/apns/{{created_apn_id}}",
+              "host": ["{{base_url}}"],
+              "path": ["api", "apns", "{{created_apn_id}}"]
+            },
+            "description": "Delete an APN. Uses created_apn_id from environment."
+          },
+          "response": []
+        }
+      ]
+    },
+        {
+          "name": "Import APNs from Excel",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "type": "file",
+                  "src": []
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{base_url}}/api/apns/import",
+              "host": ["{{base_url}}"],
+              "path": ["api", "apns", "import"]
+            }
+          }
+        },
+    {
+      "name": "4. Admin APIs - Import & Templates",
+      "description": "APIs for importing APNs and downloading templates",
+      "item": [
+        {
+          "name": "Download CSV Template",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test('Status code is 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "pm.test('Response is a file', function () {",
+                  "    pm.expect(pm.response.headers.get('Content-Type')).to.include('text/csv');",
+                  "});"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/apns/download-template",
+              "host": ["{{base_url}}"],
+              "path": ["api", "apns", "download-template"]
+            },
+            "description": "Download CSV template with 10 sample rows"
+          },
+          "response": []
+        },
+        {
+          "name": "Download Excel Template (Formatted)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test('Status code is 200', function () {",
+                  "    pm.response.to.have.status(200);",
+                  "});",
+                  "",
+                  "pm.test('Response is an Excel file', function () {",
+                  "    var contentType = pm.response.headers.get('Content-Type');",
+                  "    pm.expect(contentType).to.satisfy(function(type) {",
+                  "        return type.includes('spreadsheet') || type.includes('excel') || type.includes('octet-stream');",
+                  "    });",
+                  "});"
+                ],
+                "type": "text/javascript"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/api/apns/download-excel-template",
+              "host": ["{{base_url}}"],
+              "path": ["api", "apns", "download-excel-template"]
+            },
+            "description": "Download formatted Excel template with 2 sheets: Template + Instructions"
+          },
+          "response": []
+        },
+      ]
+    },
+    {
+      "name": "eSIM with APN",
+      "item": [
+        {
+          "name": "Get eSIM with APN",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/esims/1",
+              "host": ["{{base_url}}"],
+              "path": ["api", "esims", "1"]
+            },
+            "description": "Get eSIM details with APN information included"
+          }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8000",
+      "type": "string"
+    },
+    {
+      "key": "token",
+      "value": "your_auth_token_here",
+      "type": "string"
+    }
+  ]
+}
